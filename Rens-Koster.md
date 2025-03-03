@@ -18,4 +18,7 @@ In mijn Lo-fi schermen heb ik de volgende features verwerkt:
 - **Profielvoorkeuren** - een gebruiker kan op basis van een soort quiz zijn voorkeuren in drankjes door geven. Hij kan informatie doorgeven zoals zijn favoriete soort alchohol etc. De site zal dit dan onthouden en voor altijd opties filteren op basis van zijn voorkeuren.
 - **Cocktaillijst** - Ook is er een lijst beschikbaar met elke cocktail die de API biedt. Deze wordt al standaard gefilterd op basis van de voorkeuren, maar de gebruiker kan dan ook deze lijst sorteren op de gewenste volgorde.
 
+## Week 4
+Deze week hebben wij getest en geëxperimenteerd met verschillende features die wij in de site willen verwerken 
+
 
