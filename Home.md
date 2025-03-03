@@ -175,6 +175,7 @@ zodat ik niet doodga.
 ## Lo-fi schermen eerste varianten
 Wij zijn begonnen door allemaal individueel onze eigen Lo-fi schermen te maken, zodat we later al deze ideeën samen kunnen voegen. Omdat we denken dat de gebruiker de site grotendeels op hun telefoon zou gebruiken, aangezien ze waarschijnlijk in de keuken staan en niet de tijd hebben om heen en weer naar een computer te lopen, gaan we onze schermen en site optimaliseren voor telefonisch gebruik. 
 ![IMG_0036](https://github.com/user-attachments/assets/5b1773da-ff65-4307-ac49-44ee0ef51921)
+![WhatsApp Image 2025-03-03 at 12 16 25](https://github.com/user-attachments/assets/55b572a5-7c6a-400d-99c7-a8c1eb52a601)
 
 
 ## Features die we in de app willen
