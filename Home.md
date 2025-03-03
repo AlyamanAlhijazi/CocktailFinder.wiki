@@ -205,7 +205,7 @@ Wij zijn begonnen door allemaal individueel onze eigen Lo-fi schermen te maken, 
 Om te bepalen of onze app gewild is bij onze doelgroep en of zij de features overbodig vinden of missen, hebben wij besloten om de doelgroep te interviewen. Deze vragen hebben wij daarvoor opgesteld:
 
 
-### vragen
+### Vragen
 
 1. Hoe kies jij meestal een cocktail als je thuis of op een feestje bent?
 
