@@ -1,10 +1,12 @@
-# **Ideegeneratie**
+
+# Week 3
+## **Ideegeneratie**
 
 We begonnen door een mindmap te maken over verschillende onderwerpen die we misschien konden doen, één over hobbies, één over vakanties, en één over recepten. Uiteindelijk hebben wij vanuit recepten een overstap gemaakt naar cocktails. Deze hebben we uiteindelijk gekozen omdat wij vonden dat wij hier het meeste mee konden i.v.m. een leuk uiterlijk van de site, ook vonden het generale idee het leukst.
 
 <img width="482" alt="Screenshot 2025-03-03 at 13 52 19" src="https://github.com/user-attachments/assets/afc50dcc-56d9-40f9-81fc-f6781cc0167b" />
 
-# **Gebruikersbelangen**
+## **Gebruikersbelangen**
 
 - Ingrediënten invoeren → cocktails vinden.  
 - Op basis van vibes een suggestie krijgen.  
@@ -12,7 +14,7 @@ We begonnen door een mindmap te maken over verschillende onderwerpen die we miss
 - Resultaten kunnen sorteren op basis van alcoholpercentage of A-Z.  
 - Een gebruiksvriendelijke interface hebben die past bij de doelgroep.  
 
-# **Technische analyse**
+## **Technische analyse**
 
 **1- eisen van de opdracht:**
 
@@ -139,7 +141,7 @@ Het is een van de weinige beschikbare cocktail-API’s, maar tegelijkertijd ook 
       "strCreativeCommonsConfirmed": "No",  
       "dateModified": "2015-09-03 03:32:59"
 
-# **Job Stories**
+## **Job Stories**
 
 Wanneer ik een feestje organiseer  
 wil ik snel een cocktail kunnen vinden die past bij de voorkeuren van mijn gasten  
@@ -168,5 +170,17 @@ zodat ik deze later gemakkelijk kan terugvinden en opnieuw kan maken.
 wanneer ik allergisch ben voor een ingrediënt,  
 wil ik geen recommendations met dat ingrediënt er in,  
 zodat ik niet doodga.
+
+# Week 4
+## Lo-fi schermen eerste varianten
+Wij zijn begonnen door allemaal individueel onze eigen Lo-fi schermen te maken, zodat we later al deze ideeën samen kunnen voegen. Omdat we denken dat de gebruiker de site grotendeels op hun telefoon zou gebruiken, aangezien ze waarschijnlijk in de keuken staan en niet de tijd hebben om heen en weer naar een computer te lopen, gaan we onze schermen en site optimaliseren voor telefonisch gebruik. 
+![IMG_0036](https://github.com/user-attachments/assets/5b1773da-ff65-4307-ac49-44ee0ef51921)
+
+
+## Features die we in de app willen
+### Op de homepage
+- Hoogst gerated cocktails op homepage en dan kan de gebruiker filteren en sorteren
+- Profiel
+- Opgeslagen cocktails
 
 
