@@ -2,6 +2,7 @@
 
 We begonnen door een mindmap te maken over verschillende onderwerpen die we misschien konden doen, één over hobbies, één over vakanties, en één over recepten. Uiteindelijk hebben wij vanuit recepten een overstap gemaakt naar cocktails. Deze hebben we uiteindelijk gekozen omdat wij vonden dat wij hier het meeste mee konden i.v.m. een leuk uiterlijk van de site, ook vonden het generale idee het leukst.
 
+![mindmap ideeen](file:///Users/renskoster/Documents/Jaar%202/FeD%20Blok%202/Screenshot%202025-03-03%20at%2012.08.52.png)
 # **Gebruikersbelangen**
 
 - Ingrediënten invoeren → cocktails vinden.  
