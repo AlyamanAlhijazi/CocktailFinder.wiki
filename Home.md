@@ -181,7 +181,24 @@ Wij zijn begonnen door allemaal individueel onze eigen Lo-fi schermen te maken, 
 ## Features die we in de app willen
 ### Op de homepage
 - Hoogst gerated cocktails op homepage en dan kan de gebruiker filteren en sorteren
+- upload eigen recept
 - Profiel
-- Opgeslagen cocktails
+- Knop naar opgeslagen cocktails
+- Cocktail van de week
+- Meerdere aantrekkende kopjes met soorten cocktails
+- zoekbalk 
+
+### Op profielpagina
+- Plek waar de gebruiker zijn/haar voorkeuren kan doorgeven
+- Gemiddelde rating van jouw cocktails
+- upload eigen recept
+- Dingen om je profiel aan te passen
+
+### Receptenpagina
+- Info cocktail
+- Instructies 
+- Ingredientenlijst met optie om af te vinken
+- Optie om review te schrijven
+- Timer
 
 
