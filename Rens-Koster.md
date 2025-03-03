@@ -15,7 +15,7 @@ Bij het feedback gesprek kregen wij te horen dat ons huidige concept nog niet ee
 ![IMG_0036](https://github.com/user-attachments/assets/c9bfa9a1-4dad-4ce9-a12b-0ab2ab598ff4)
 In mijn Lo-fi schermen heb ik de volgende features verwerkt:
 - **Een section met de populairste cocktails** - Dit kan op basis van likes of reviews zijn en hier kan een gebruiker de hoogst beoordeelde cocktails zien. Vervolgens kan de gebruiker de soort alchohol aanklikken om zo de cocktails te zien op basis van zijn alchohol keuze.
--**Profielvoorkeuren** - een gebruiker kan op basis van een soort quiz zijn voorkeuren in drankjes door geven. Hij kan informatie doorgeven zoals zijn favoriete soort alchohol etc. De site zal dit dan onthouden en voor altijd opties filteren op basis van zijn voorkeuren.
--**Cocktaillijst** - Ook is er een lijst beschikbaar met elke cocktail die de API biedt. Deze wordt al standaard gefilterd op basis van de voorkeuren, maar de gebruiker kan dan ook deze lijst sorteren op de gewenste volgorde.
+- **Profielvoorkeuren** - een gebruiker kan op basis van een soort quiz zijn voorkeuren in drankjes door geven. Hij kan informatie doorgeven zoals zijn favoriete soort alchohol etc. De site zal dit dan onthouden en voor altijd opties filteren op basis van zijn voorkeuren.
+- **Cocktaillijst** - Ook is er een lijst beschikbaar met elke cocktail die de API biedt. Deze wordt al standaard gefilterd op basis van de voorkeuren, maar de gebruiker kan dan ook deze lijst sorteren op de gewenste volgorde.
 
 
