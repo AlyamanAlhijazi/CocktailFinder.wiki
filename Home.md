@@ -203,21 +203,38 @@ Wij zijn begonnen door allemaal individueel onze eigen Lo-fi schermen te maken, 
 
 ## Gebruikersonderzoek
 Om te bepalen of onze app gewild is bij onze doelgroep en of zij de features overbodig vinden of missen, hebben wij besloten om de doelgroep te interviewen. Deze vragen hebben wij daarvoor opgesteld:
-**vragen**
+
+
+### vragen
+
 1. Hoe kies jij meestal een cocktail als je thuis of op een feestje bent?
+
 2. Wat vind je belangrijk bij het zoeken naar een cocktailrecept? (bijvoorbeeld: snelheid, ingrediënten, smaakprofiel)
+
 3. Heb je ooit een cocktail gemaakt met een recept van internet? Hoe was die ervaring?
+
 4. Wat zou jou overtuigen om deze app te gebruiken in plaats van gewoon online een recept op te zoeken?
+
 5. Wat zou je handig vinden om direct op de homepage te zien als je de app opent?
+
 6. Zou je het leuk vinden om je eigen cocktailrecepten te kunnen uploaden en delen met anderen? Waarom wel/niet?
+
 7. Hoe belangrijk zou het voor jou zijn om cocktailsuggesties te krijgen op basis van jouw smaakvoorkeuren?
+
 8. Zou je het nuttig vinden om een profiel te hebben waar je jouw favoriete cocktails en voorkeuren kunt opslaan? Waarom wel/niet?
+
 9. Vind je het interessant om te zien hoe andere gebruikers jouw cocktails beoordelen?
+
 10. Wat verwacht je te zien op een cocktailreceptpagina?
+
 11. Wat zou je handig vinden om tijdens het maken van een cocktail bij de hand te hebben? (bijv. een timer, afvinkbare ingrediëntenlijst, alternatieven)
+
 12. Heb je ooit een recept niet geprobeerd omdat het te ingewikkeld leek? Wat had dat makkelijker kunnen maken?
+
 13. Welke functies spreken je het meest aan in deze app en waarom?
+
 14. Zijn er features waarvan je denkt: dit zou ik niet gebruiken? Waarom?
+
 15. Mis je nog iets in deze app dat het leuker of handiger zou maken voor jou?
 
 
