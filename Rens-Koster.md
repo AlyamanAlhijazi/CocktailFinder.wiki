@@ -12,7 +12,10 @@ Voor het filteren van producten leek het mij het handigste om de gebruiker een s
 Bij het feedback gesprek kregen wij te horen dat ons huidige concept nog niet een feature heeft waardoor een klant naar onze site zou kunnen gaan, i.p.v. het vragen aan bijvoorbeeld ChatGPT. We hebben daarom besloten om allemaal zelf een paar lo-fi schermen te maken van onze site en het idee wat wij erbij hebben, met nieuwe features
 
 ## Lo-fi schermen
-![IMG_0036](https://github.com/user-attachments/assets/6044a1dd-56ed-414b-afb4-c809887b8f20)
-In mijn Lo-fi schermen 
+![IMG_0036](https://github.com/user-attachments/assets/c9bfa9a1-4dad-4ce9-a12b-0ab2ab598ff4)
+In mijn Lo-fi schermen heb ik de volgende features verwerkt:
+- **Een section met de populairste cocktails** - Dit kan op basis van likes of reviews zijn en hier kan een gebruiker de hoogst beoordeelde cocktails zien. Vervolgens kan de gebruiker de soort alchohol aanklikken om zo de cocktails te zien op basis van zijn alchohol keuze.
+-**Profielvoorkeuren** - een gebruiker kan op basis van een soort quiz zijn voorkeuren in drankjes door geven. Hij kan informatie doorgeven zoals zijn favoriete soort alchohol etc. De site zal dit dan onthouden en voor altijd opties filteren op basis van zijn voorkeuren.
+-**Cocktaillijst** - Ook is er een lijst beschikbaar met elke cocktail die de API biedt. Deze wordt al standaard gefilterd op basis van de voorkeuren, maar de gebruiker kan dan ook deze lijst sorteren op de gewenste volgorde.
 
 
