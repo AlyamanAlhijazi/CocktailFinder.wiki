@@ -22,7 +22,7 @@ Voor shaken, roeren, of infusies (bijv. 30 seconden schudden).
 
 -Beoordelen & Reacties: 
 Gebruikers kunnen hun cocktails beoordelen en tips achterlaten
-
+** Lo
 ![WhatsApp Image 2025-03-03 at 12 16 25](https://github.com/user-attachments/assets/be0ac081-076a-4b19-b7aa-cb0a32b4a191)
 
 
