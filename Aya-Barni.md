@@ -1,4 +1,7 @@
-Na feedback:
+
+
+
+#Na feedback:
 
 Tijdens mijn zoektocht naar nieuwe en frisse ideeën om onse poeject verder te ontwikkelen, kwam ik verschillende nieuwe ideeën tegen die het poeject zeker naar een hoger niveau zullen tillen:
 
