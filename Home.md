@@ -237,5 +237,133 @@ Om te bepalen of onze app gewild is bij onze doelgroep en of zij de features ove
 
 15. Mis je nog iets in deze app dat het leuker of handiger zou maken voor jou?
 
+## De interviews
+We hebben vervolgens een paar van onze vrienden/kennissen die een interesse hebben in het maken van cocktails deze vragen gesteld.
+
+### Kate
+**1. Hoe kies jij meestal een cocktail als je thuis of op een feestje bent?**
+Meestal kijk ik gewoon wat we in huis hebben en zoek dan een recept op basis van die ingrediënten. Soms probeer ik gewoon wat uit, maar meestal wil ik wel een beetje een richtlijn.
+
+**2. Wat vind je belangrijk bij het zoeken naar een cocktailrecept?**
+Het moet simpel en snel te maken zijn. Als ik een recept zie met allemaal gekke siropen of dingen die ik nooit in huis heb, haak ik meteen af.
+
+**3. Heb je ooit een cocktail gemaakt met een recept van internet? Hoe was die ervaring?**
+Ja, best vaak. Soms werkt het goed, maar andere keren mislukken ze totaal omdat ik bijvoorbeeld niet de juiste verhoudingen had of omdat ik iets moest vervangen.
+
+**4. Wat zou jou overtuigen om deze app te gebruiken in plaats van gewoon online een recept op te zoeken?**
+Als ik bijvoorbeeld meteen kan filteren op wat ik in huis heb en dan gelijk zie wat ik kan maken. Of als ik makkelijk kan opslaan welke cocktails ik lekker vond.
+
+**5. Wat zou je handig vinden om direct op de homepage te zien als je de app opent?**
+Iets van "Cocktail van de week" of een paar snelle suggesties. Ik wil niet te veel moeten zoeken.
+
+**6. Zou je het leuk vinden om je eigen cocktailrecepten te kunnen uploaden en delen met anderen?**
+Misschien wel, maar ik weet niet of ik het echt zou gebruiken. Ik ben niet echt een cocktail-expert.
+
+**7. Hoe belangrijk zou het voor jou zijn om cocktailsuggesties te krijgen op basis van jouw smaakvoorkeuren?**
+Dat zou handig zijn, vooral als het echt goed aansluit bij wat ik lekker vind.
+
+**8. Zou je het nuttig vinden om een profiel te hebben waar je jouw favoriete cocktails en voorkeuren kunt opslaan? Waarom wel/niet?**
+Ja, dat lijkt me best chill. Dan hoef ik niet steeds opnieuw te zoeken naar die paar cocktails die ik echt lekker vond.
+
+**9. Vind je het interessant om te zien hoe andere gebruikers jouw cocktails beoordelen?**
+Ja, maar ik zou niet echt actief mijn eigen recepten delen, denk ik.
+
+**10. Wat verwacht je te zien op een cocktailreceptpagina?**
+Een duidelijke ingrediëntenlijst, stappenplan en misschien een video.
+
+**11. Wat zou je handig vinden om tijdens het maken van een cocktail bij de hand te hebben?**
+Een afvinkbare ingrediëntenlijst klinkt handig, vooral als je snel wilt checken of je alles hebt.
+
+**12. Heb je ooit een recept niet geprobeerd omdat het te ingewikkeld leek?**
+Ja, als er te veel exotische ingrediënten in zitten die ik niet heb, zoek ik gewoon een ander recept.
+
+**13. Welke functies spreken je het meest aan in deze app en waarom?**
+De mogelijkheid om cocktails te zoeken op basis van wat je al in huis hebt.
+
+**14. Zijn er features waarvan je denkt: dit zou ik niet gebruiken?**
+Misschien het recepten uploaden, maar dat ligt meer aan mij.
+
+**15. Mis je nog iets in deze app dat het leuker of handiger zou maken voor jou?**
+Misschien een soort ‘cocktail van de maand’ met een uitleg waarom die goed is.
+
+### Miel
+**1. Hoe kies jij meestal een cocktail als je thuis of op een feestje bent?**
+Ik kijk meestal naar wat mensen om me heen willen drinken. Als het een feestje is, wil ik iets maken wat makkelijk voor een groep werkt.
+
+**2. Wat vind je belangrijk bij het zoeken naar een cocktailrecept?**
+Het moet een beetje speciaal zijn, maar niet te ingewikkeld. Ik wil niet 10 minuten bezig zijn per glas.
+
+**3. Heb je ooit een cocktail gemaakt met een recept van internet? Hoe was die ervaring?**
+Ja, en meestal lukt het prima. Maar soms kom ik er halverwege achter dat ik een essentieel ingrediënt mis.
+
+**4. Wat zou jou overtuigen om deze app te gebruiken in plaats van gewoon online een recept op te zoeken?**
+Als het sneller werkt en ik niet door honderd irrelevante recepten hoef te scrollen.
+
+**5. Wat zou je handig vinden om direct op de homepage te zien als je de app opent?**
+Een lijst met populaire cocktails en een zoekfunctie die direct werkt.
+
+**6. Zou je het leuk vinden om je eigen cocktailrecepten te kunnen uploaden en delen met anderen?**
+Ja, vooral als het goed wordt weergegeven en mensen kunnen reageren of feedback kunnen geven.
+
+**7. Hoe belangrijk zou het voor jou zijn om cocktailsuggesties te krijgen op basis van jouw smaakvoorkeuren?**
+Lijkt me handig, vooral als het suggesties geeft op basis van eerdere cocktails die ik heb geprobeerd.
+
+**8. Zou je het nuttig vinden om een profiel te hebben waar je jouw favoriete cocktails en voorkeuren kunt opslaan? Waarom wel/niet?**
+Ja, want als ik iets goeds heb gemaakt, wil ik het snel terug kunnen vinden.
+
+**9. Vind je het interessant om te zien hoe andere gebruikers jouw cocktails beoordelen?**
+Ja, dat maakt het wel leuker en interactiever.
+
+**10. Wat verwacht je te zien op een cocktailreceptpagina?**
+Een duidelijke indeling, geen lange verhalen. Gewoon snel de info die ik nodig heb.
+
+**11. Wat zou je handig vinden om tijdens het maken van een cocktail bij de hand te hebben?**
+Een timer als een cocktail iets moet shaken of rusten.
+
+**12. Heb je ooit een recept niet geprobeerd omdat het te ingewikkeld leek?**
+Ja, vooral als het ingrediënten vereist die ik waarschijnlijk nooit meer ga gebruiken.
+
+**13. Welke functies spreken je het meest aan in deze app en waarom?**
+Favorieten opslaan en een goede zoekfunctie.
+
+**14. Zijn er features waarvan je denkt: dit zou ik niet gebruiken?**
+Misschien het uploaden van eigen recepten, maar dat hangt af van hoe goed het werkt.
+
+**15. Mis je nog iets in deze app dat het leuker of handiger zou maken voor jou?**
+Misschien een boodschappenlijstje functie, zodat ik weet wat ik nog moet halen.
+
+### Nicolas
+**1. Hoe kies jij meestal een cocktail als je thuis of op een feestje bent?**
+Ik zoek vaak nieuwe dingen om uit te proberen, meestal via social media of YouTube.
+
+**2. Wat vind je belangrijk bij het zoeken naar een cocktailrecept?**
+Ik wil zien hoe het eruitziet en of het er interessant uitziet om te maken.
+
+**3. Heb je ooit een cocktail gemaakt met een recept van internet? Hoe was die ervaring?**
+Ja, en meestal was het een succes. Maar soms kloppen de hoeveelheden niet helemaal.
+
+**4. Wat zou jou overtuigen om deze app te gebruiken in plaats van gewoon online een recept op te zoeken?**
+Als het inspiratie biedt en ik makkelijk nieuwe dingen kan ontdekken.
+
+**5. Wat zou je handig vinden om direct op de homepage te zien als je de app opent?**
+Een paar trending cocktails en iets wat me kan verrassen.
+
+**6. Zou je het leuk vinden om je eigen cocktailrecepten te kunnen uploaden en delen met anderen?**
+Ja, zeker!
+
+**7. Hoe belangrijk zou het voor jou zijn om cocktailsuggesties te krijgen op basis van jouw smaakvoorkeuren?**
+Best wel, vooral als het helpt om nieuwe smaken te ontdekken.
+
+**10. Wat zou je handig vinden om tijdens het maken van een cocktail bij de hand te hebben?**
+Een optie om alternatieve ingrediënten te krijgen als ik iets niet heb.
+
+**15. Mis je nog iets in deze app dat het leuker of handiger zou maken voor jou?**
+Misschien een optie om cocktails te vergelijken.
+
+## **Nieuwe technische analyse**
+Op basis van de interviews en de feedback sessie van vorige week hebben we nieuwe features die wij willen verwerken in onze site.
+
+**Wat hebben we nodig**
+- 
 
 
