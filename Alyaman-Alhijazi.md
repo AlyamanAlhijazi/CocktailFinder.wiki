@@ -71,7 +71,9 @@ die alle gebruikersbelangen waar maakt.
 
 **Hoe dat zou kunnen werken?**
 1. eerst zoeken in de CocktailDB Api.
-2. Als een cocktail daar niet staat dan zoeken in ons eigen database.
+2. Als een cocktail daar n
+
+iet staat dan zoeken in ons eigen database.
 3. Beoordelingen en ratings worden opgeslagen in ons eigen database.
 
 ## Mijn vragen voor de docenten:
@@ -79,3 +81,9 @@ die alle gebruikersbelangen waar maakt.
 2. Is de beoordelingen en leaderboard haalbaar? 
 3. Kun je zelf een random cocktail suggestie bouwen of is het API afhankelijk?
 
+## Lo-Fi schermen
+
+![WhatsApp Image 2025-03-06 at 15 28 22](https://github.com/user-attachments/assets/ae6bb559-dcc7-4546-9730-3dd9680a4fa9)
+![WhatsApp Image 2025-03-06 at 15 28 34](https://github.com/user-attachments/assets/66e50169-6d66-48ca-9211-60cbd388e8a8)
+![WhatsApp Image 2025-03-06 at 15 29 45](https://github.com/user-attachments/assets/67d9d4b5-4f75-4079-aa3b-d5d0bc0b6487)
+![WhatsApp Image 2025-03-06 at 15 30 19](https://github.com/user-attachments/assets/fa8be1e7-1a1d-44f2-8217-0aa18077cd0d)
