@@ -28,11 +28,10 @@ Nadat wij een besluit hebben gemaakt wat wij wilden verwerken, hebben we taken v
 
 <img width="400" alt="Screenshot 2025-03-06 at 16 09 01" src="https://github.com/user-attachments/assets/46f322dc-4834-4f8a-82b0-da44e399227e" />
 
-Bij het maken van de home page had ik nog moeite met het bedenken van hoe wij het deel deden voor de meest populaire cocktails en voor de cocktails made by users. Misschien dat dat kwam omdat de server zelf nog niet opgesteld was voordat ik hieraan begon, ik had immers geen data die ik erin kon zetten om te verwerken. Ik denk dat meer mogelijk is, wanneer dit wel gedaan is. Daarom denk ik dat wij volgende week meer progressie kunnen maken, ook hierin
+Bij het maken van de home page had ik nog moeite met het bedenken van hoe wij het deel deden voor de meest populaire cocktails en voor de cocktails made by users. Misschien dat dat kwam omdat de server zelf nog niet opgesteld was voordat ik hieraan begon, ik had immers geen data die ik erin kon zetten om te verwerken. Ik denk dat meer mogelijk is, wanneer dit wel gedaan is. Daarom denk ik dat wij volgende week meer progressie kunnen maken, ook hierin.
 
 ### Vragen voor feedback sessie
-- Wat is de juiste manier om te beginnen, waar moeten we mee beginnen bij het coderen. 
-- Hebben wij goed genoeg beargumenteerd waarom wij elke feature in de app verwerken 
-- 
-
+- Wat is de juiste manier om te beginnen, waar moeten we mee beginnen bij het coderen?
+- Hebben wij goed genoeg beargumenteerd waarom wij elke feature in de app verwerken?
+- Zijn er dingen in ons concept van de site, die heel lastig of niet reëel zouden kunnen zijn met uitwerken?
 
