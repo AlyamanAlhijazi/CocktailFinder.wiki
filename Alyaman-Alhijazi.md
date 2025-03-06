@@ -82,6 +82,7 @@ iet staat dan zoeken in ons eigen database.
 3. Kun je zelf een random cocktail suggestie bouwen of is het API afhankelijk?
 
 ## Lo-Fi schermen
+<img src="https://github.com/user-attachments/assets/ae6bb559-dcc7-4546-9730-3dd9680a4fa9" width="300">
 
 ![WhatsApp Image 2025-03-06 at 15 28 22](https://github.com/user-attachments/assets/ae6bb559-dcc7-4546-9730-3dd9680a4fa9)
 ![WhatsApp Image 2025-03-06 at 15 28 34](https://github.com/user-attachments/assets/66e50169-6d66-48ca-9211-60cbd388e8a8)
