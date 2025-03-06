@@ -22,6 +22,41 @@ Daarom hebben we gekozen voor:
    zodat de resultaten beter aansluiten bij de gebruikerservaring.
 3. Duidelijke visuele feedback door middel van een overzichtelijke weergave van resultaten,
    inclusief afbeeldingen en ingrediëntenlijsten.
+## feedback:
+ons feedback was dat wij naar manieren of features moeten kijken dat ons app bijzonder of aantrekkelijk
+om te gebruiken maken.
+daarna meerdere lof schermen maken en beslissen een eindversie maken met de belangrijkste features voor de gebruiker.
 
+## conclusie:
+deze week heb ik me voornamelijk bezig gehouden met de backend van ons project, door onderzoek te doen naar 
+benodigde technieken en mogelijkheden voor de interacties in ons website.
+daarnaast heb ik zelf studie gedaan naar onderwerpen die wij in de les hebben behandeld, omdat niet alles 
+helder was voor mijn zoals dat nam maar een [ackage manager is en geen framework.
+
+# week 4
+in deze week heb ik me bezig gehouden met het verwerken van de feedback van vorig week, strevend naar een concept 
+die alle gebruikersbelangen waar maakt.
+
+## mijn concept:
+
+**1.🔎 Zoeken op ingrediënten of cocktailnaam**
+* Gebruikers kunnen een lijst met beschikbare ingrediënten invoeren.
+  De app toont alle cocktails die met deze ingrediënten gemaakt kunnen worden.
+* Ook is er een zoekfunctie op naam, zodat gebruikers een specifieke cocktail kunnen opzoeken.
+
+**2. 🔄 Filteropties (Licht, Sterk, Seizoensgebonden)**
+* Gebruikers kunnen drankjes filteren op sterkte (lichte of sterke cocktails).
+* Cocktails worden ingedeeld op basis van seizoenen (zomerse, winterse, etc.).
+  Dit maakt het makkelijker om een cocktail te vinden die bij de situatie past.
+
+**3. 🏆 Cocktail Leaderboard (Top-rated Cocktails)**
+* De populairste cocktails worden weergegeven op een leaderboard.
+  Dit kan gebaseerd zijn op de CocktailDB API.
+* Gebruikers kunnen ontdekken welke cocktails wereldwijd het meest geliefd zijn.
+
+4. 🎲 Cocktail Roulette (Verrassingssuggestie)
+* Een knop waarmee gebruikers willekeurig een cocktail kunnen laten genereren.
+  Handig voor als iemand niet weet wat te kiezen of iets nieuws wil proberen.
+  Gebruikt de "Random Cocktail" endpoint van de API.
 
 
