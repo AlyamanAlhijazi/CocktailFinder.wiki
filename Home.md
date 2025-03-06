@@ -364,6 +364,44 @@ Misschien een optie om cocktails te vergelijken.
 Op basis van de interviews en de feedback sessie van vorige week hebben we nieuwe features die wij willen verwerken in onze site.
 
 **Wat hebben we nodig**
-- 
+- Zoeksysteem op basis naam van Cocktail
+- Beoordelingsysteem met sterren
+- Random cocktail button
+- Alle cocktails filteren
+- Alle cocktails sorteren
+- Formulier voor gebruiker om account te maken
+- Formulier voor gebruiker om recept te uploaden
+- Manier op Cocktails op te slaan
 
+**Welke soort filters**
+- Soorten alchohol
+- Soort glas
+- Mock/cocktail 
 
+**Welke soort sorteren**
+- Beoordeling
+- Sterkte Drankje
+
+**Zoeksysteem op basis van de naam van een cocktail**
+Kate zoekt vaak cocktails die ze eerder ergens zag, Miel wil snel een drankje vinden zonder te scrollen, en Nicolas zoekt vooral bekende klassiekers. Een zoekfunctie maakt dit makkelijker.
+
+**Beoordelingssysteem met sterren**
+Miel en Nicolas willen op basis van beoordelingen de beste cocktails vinden, terwijl Kate het handig vindt om snel populaire drankjes te zien.
+
+**Random cocktail button**
+Kate en Miel willen soms verrast worden, terwijl Nicolas het vooral leuk vindt als hij met vrienden iets nieuws wil proberen.
+
+**Filters: Soort alcohol, soort glas, mocktail/cocktail**
+Kate filtert op alcoholsoort, Miel op glas (afhankelijk van wat hij heeft), en Nicolas wil makkelijk mocktails kunnen vinden.
+
+**Sorteren: Beoordeling, sterkte van het drankje**
+Nicolas wil sorteren op beoordelingen, Miel op sterkte zodat hij kan kiezen tussen lichte en sterke drankjes. Kate vindt beide opties handig.
+
+**Formulier voor gebruiker om account te maken**
+Kate wil haar favorieten opslaan, Nicolas maakt een account als dat kan, en Miel wil sneller toegang tot eerder bekeken recepten.
+
+**Formulier voor gebruiker om recept te uploaden**
+Kate wil haar creaties delen, Nicolas bekijkt liever die van anderen, en Miel zou uploaden als het snel en makkelijk gaat.
+
+**Manier om cocktails op te slaan**
+Kate en Nicolas willen hun favorieten makkelijk terugvinden, en Miel vindt een persoonlijk receptenboek handig.
