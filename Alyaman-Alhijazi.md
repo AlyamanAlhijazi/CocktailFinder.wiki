@@ -54,9 +54,28 @@ die alle gebruikersbelangen waar maakt.
   Dit kan gebaseerd zijn op de CocktailDB API.
 * Gebruikers kunnen ontdekken welke cocktails wereldwijd het meest geliefd zijn.
 
-4. 🎲 Cocktail Roulette (Verrassingssuggestie)
+**4. 🎲 Cocktail Roulette (Verrassingssuggestie)**
 * Een knop waarmee gebruikers willekeurig een cocktail kunnen laten genereren.
   Handig voor als iemand niet weet wat te kiezen of iets nieuws wil proberen.
   Gebruikt de "Random Cocktail" endpoint van de API.
 
+**5. Gebruikers kunnen eten cocktail uploaden**
+* Gebruikers vullen een formulier in met de naam, ingrediënten, bereidingswijze en eventueel een afbeelding.
+* Met de backend slaan we deze op in ons MongoDB database.
+* Deze dat wordt weer opgehaald en weergegeven in de app.
+
+**6. Beoordeling en rating**
+* Elke cocktail krijgt een reviewsysteem waarbij gebruikers een rating (1-5 sterren) en een comment kunnen achterlaten.
+* Deze reviews worden opgeslagen in de database en bij de betreffende cocktail weergegeven.
+* Wij kunnen een gemiddelde rating berekenen en tonen in het leaderboard.
+
+**Hoe dat zou kunnen werken?**
+1. eerst zoeken in de CocktailDB Api.
+2. Als een cocktail daar niet staat dan zoeken in ons eigen database.
+3. Beoordelingen en ratings worden opgeslagen in ons eigen database.
+
+## Mijn vragen voor de docenten:
+1. Hoe werkt het met fotos van de cocktail uploaden in een formulier?
+2. Is de beoordelingen en leaderboard haalbaar? 
+3. Kun je zelf een random cocktail suggestie bouwen of is het API afhankelijk?
 
