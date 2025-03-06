@@ -381,7 +381,7 @@ Op basis van de interviews en de feedback sessie van vorige week hebben we nieuw
 **Welke soort sorteren**
 - Beoordeling
 - Sterkte Drankje
-
+## **Bevindingen**
 **Zoeksysteem op basis van de naam van een cocktail**
 Kate zoekt vaak cocktails die ze eerder ergens zag, Miel wil snel een drankje vinden zonder te scrollen, en Nicolas zoekt vooral bekende klassiekers. Een zoekfunctie maakt dit makkelijker.
 
