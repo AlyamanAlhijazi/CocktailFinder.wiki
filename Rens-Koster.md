@@ -19,6 +19,14 @@ In mijn Lo-fi schermen heb ik de volgende features verwerkt:
 - **Cocktaillijst** - Ook is er een lijst beschikbaar met elke cocktail die de API biedt. Deze wordt al standaard gefilterd op basis van de voorkeuren, maar de gebruiker kan dan ook deze lijst sorteren op de gewenste volgorde.
 
 ## Week 4
-Deze week hebben wij getest en geëxperimenteerd met verschillende features die wij in de site willen verwerken 
+Deze week hebben wij getest en geëxperimenteerd met verschillende features die wij in de site willen verwerken. Dit hebben we op basis van wat interviews gedaan en wat reeel was voor ons. Ik heb deze interviews afgelegd met wat vrienden, die een interesse hebben in het maken van cocktails, deze kan je zien in de main wiki page.
+
+Nadat wij een besluit hebben gemaakt wat wij wilden verwerken, hebben we taken verdeeld over waar wij research over gaan doen en e.v.het een begin te maken hieraan. Ik heb hierbij het coderen met gebruik van EJS gekozen, aangezien ik dit waarschijnlijk veel ga gebruiken. Bij onze site willen we onderaan de page een hele lijst met alle cocktails hebben, en aangezien onze database veel cocktails heeft, gaat het veel moeite kosten om elke individueel erin te coderen. Ook is het niet handig als er nieuwe cocktails worden toegevoegd. Daarom gaan we gebruik maken van een forEach loop. Dit zal er zo uitzien: 
+<% data.forEach(function(cocktail){ %>
+     <li>cocktail.name</li>
+<% }); %>
+
+### Vragen voor feedback sessie
+- Wat is de juiste manier om te beginnen, waar moeten we mee beginnen bij het coderen. 
 
 
