@@ -536,6 +536,8 @@ Sorteren
 | **Cocktails opslaan (favorietenlijst)** | MongoDB-relatie tussen users en cocktails | idk yet----| ✅ MongoDB-opslag is persistent, maar vereist databasebeheer. |
 
 ## **Low-fi schermen in Figma** 
+We hebben dus gekozen om eerst onze focus te leggen op het maken en laten werken van schermen op mobiel formaat, omdat wij ervan uitgaan dat de meeste gebruikers het op hun telefoon gaan gebruiken. Ook daarom hebben wij de navigatie onder aan het scherm gezet, omdat de gebruiker dan makkelijker bij deze knoppen kan. 
+
 -Home pagina:
 
 Dit is het startscherm van de app waar gebruikers door cocktails kunnen bladeren. Gebruikers kunnen zoeken naar een cocktail, de populairste cocktails bekijken of een willekeurige cocktail kiezen via de knop "I'd like a suprise!". Er is ook een sectie "All Cocktails" die alle beschikbare cocktails toont.
