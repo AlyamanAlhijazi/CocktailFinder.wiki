@@ -406,6 +406,135 @@ Kate wil haar creaties delen, Nicolas bekijkt liever die van anderen, en Miel zo
 **Manier om cocktails op te slaan**
 Kate en Nicolas willen hun favorieten makkelijk terugvinden, en Miel vindt een persoonlijk receptenboek handig.
 
+
+## Technische Analyse 2:
+Onze app helpt gebruikers om cocktails te zoeken op basis van ingrediënten of naam, cocktails te beoordelen,
+en een random cocktail te krijgen. Daarnaast kunnen gebruikers filters toepassen (zoals alcoholsoort en sterkte), 
+en zelf recepten uploaden.
+
+**Om dit te bouwen gebruiken we:**
+1. Backend: Node.js + Express (voor de API
+2. Database: MongoDB met Mongoose (voor het opslaan van cocktails en gebruikers)
+3. Frontend: React en/of TailwindCSS (voor een snelle en moderne UI)
+4. Externe API: TheCocktailDB (voor het ophalen van bestaande cocktails)
+5. Authenticatie: JWT (voor veilige gebruikerslogins)
+6. Beeldopslag: Multer (voor afbeeldingen van cocktails)
+
+**Wat hebbenn wij nodig en hoe realiseren wij dat?**
+### 1. 🔍 Zoekfunctie:
+We willen dat gebruikers cocktails kunnen zoeken door een naam in te typen of een alcohol soort te selecteren.
+
+**Oplossing:**
+* Express backend met een route die cocktails uit MongoDB zoekt op naam of alcohol soort naam.
+* MongoDB $regex wordt gebruikt om flexibel te zoeken op tekst.
+
+**Backend (Express) route:** _Bron is: https://www.geeksforgeeks.org/mongodb-regex/_
+
+app.get('/api/cocktails/search', async (req, res) => {
+    const { name, ingredient } = req.query;
+    let query = {};
+
+    if (name) query.name = { $regex: name, $options: 'i' };
+    if (ingredient) query.ingredients = { $regex: ingredient, $options: 'i' };
+
+    const cocktails = await Cocktail.find(query);
+    res.json(cocktails);
+});
+
+### 2. ⭐ Beoordelingssysteem (Sterren geven aan een cocktail)
+Gebruikers kunnen een beoordeling (1-5 sterren) geven aan cocktails.
+
+**Oplossing:**
+* MongoDB array in cocktailschema waarin beoordelingen van gebruikers worden opgeslagen.
+* Bij elke beoordeling wordt het gemiddelde opnieuw berekend.
+
+**Backend route** _GPT_
+
+app.post('/api/cocktails/rate', async (req, res) => {
+    const { cocktailId, rating, userId } = req.body;
+
+    const cocktail = await Cocktail.findById(cocktailId);
+    cocktail.ratings.push({ userId, rating });
+
+    // Gemiddelde opnieuw berekenen
+    cocktail.avgRating = cocktail.ratings.reduce((sum, r) => sum + r.rating, 0) / cocktail.ratings.length;
+
+    await cocktail.save();
+    res.json(cocktail);
+});
+
+**Frontend route**
+idk yet-----
+
+### 3. Random cocktail button
+De gebruiker kan een willekeurige cocktail laten genereren.
+
+**Oplossing:**
+* MongoDB gebruikt $sample om willekeurig een cocktail te kiezen.
+
+**Backend route**
+
+`app.get('/api/cocktails/random', async (req, res) => {`
+    `const cocktail = await Cocktail.aggregate([{ $sample: { size: 1 } }]);`
+    `res.json(cocktail);`
+`})`
+
+**Frontend knop**
+idk yet----
+
+### 4. 📝 Formulier om een recept te uploaden
+Gebruikers kunnen hun eigen cocktail uploaden met een naam, ingrediënten, bereidingswijze en een afbeelding.
+
+**Oplossing**
+* Multer wordt gebruikt om afbeeldingen lokaal te bewaren.
+* Cocktailgegevens worden opgeslagen in MongoDB.
+
+**Backend route**
+idk yet----
+
+**Frontend**
+idk yet----
+
+### 5. filteren en sorteren
+Filters
+* Alcoholsoort
+* Glas
+* Mocktail of alcoholisch
+
+Sorteren
+* Op beoordeling
+* Op sterkte
+
+**Oplossing**
+* MongoDB $match en $sort voor filtering en sorteren.
+
+**Backend route**
+
+`app.get('/api/cocktails', async (req, res) => {
+    let query = {};
+    if (req.query.alcohol) query.alcoholType = req.query.alcohol;
+    if (req.query.glass) query.glassType = req.query.glass;
+    if (req.query.mocktail) query.isAlcoholic = req.query.mocktail === 'false' ? false : true;
+
+    let cocktails = await Cocktail.find(query);
+    if (req.query.sort) cocktails = cocktails.sort((a, b) => b[req.query.sort] - a[req.query.sort]);
+
+    res.json(cocktails);
+});`
+
+### Evaluatie van de technieken en oplossingen
+
+| Functionaliteit                     | Oplossing         | Alternatief | Beoordeling |
+|--------------------------------------|------------------|-------------|-------------|
+| **Zoekfunctie (Cocktail op naam/alcoholsoort)** | MongoDB `$regex` voor flexibele zoekopdrachten | Full-text search | ✅ `$regex` is eenvoudig en effectief. |
+| **Beoordelingssysteem (Sterren geven)** | MongoDB-array met ratings + gemiddeld berekenen | Externe review API (bv. Trustpilot) | ✅ Directe opslag in database is efficiënt. |
+| **Random Cocktail Button** | MongoDB `$sample` om een willekeurige cocktail te kiezen | Genereren op basis van timestamp | ✅ `$sample` is eenvoudig. |
+| **Recepten uploaden (met afbeelding)** | Multer voor lokale opslag of Cloudinary voor externe opslag | Amazon S3 | ✅ Cloudinary is schaalbaar en eenvoudig, maar vereist een API-key. dus gebruiken wij Multer |
+| **Filters (op alcoholsoort, glas, sterkte)** | MongoDB `$match` + frontend filters | GraphQL met custom resolvers | ✅ MongoDB filtering is snel en eenvoudig te implementeren. |
+| **Sorteren (op beoordeling, sterkte)** | MongoDB `$sort` | Idk yet---- | ✅ Backend sorting is efficiënter |
+| **Authenticatie (gebruikersaccounts)** | JWT voor token-based authenticatie en bcyrpt voor hashing| OAuth (Google/Facebook login) | ✅ JWT is eenvoudig en veilig. |
+| **Cocktails opslaan (favorietenlijst)** | MongoDB-relatie tussen users en cocktails | idk yet----| ✅ MongoDB-opslag is persistent, maar vereist databasebeheer. |
+
 ## **Low-fi schermen in Figma** 
 -Home pagina:
 
