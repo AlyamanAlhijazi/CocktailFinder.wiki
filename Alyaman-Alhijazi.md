@@ -218,3 +218,26 @@ Sorteren
 | **Authenticatie (gebruikersaccounts)** | JWT voor token-based authenticatie en bcyrpt voor hashing| OAuth (Google/Facebook login) | ✅ JWT is eenvoudig en veilig. |
 | **Cocktails opslaan (favorietenlijst)** | MongoDB-relatie tussen users en cocktails | idk yet----| ✅ MongoDB-opslag is persistent, maar vereist databasebeheer. |
 
+## to do voor in de weekend
+1. Basis setup
+> MongoDB database aanmaken
+> data base link toevoegen aan de .env bestand
+> express server opzetten
+
+2. database modellen maken voor gebruikers en cocktails
+> een map /models aanmaken
+> een Cocktail model (models/Cocktail.js) aanmaken
+> een Gebruiker model (models/User.js) aanmaken
+
+3. Routes aanmaken voor cocktails en gebruikers
+> een Cocktail route toevoegen (routes/cocktailRoutes.js)
+> een Gebruiker route toevoegen (routes/userRoutes.js)
+> de routes toevoegen aan server.js
+
+4. Authentication en User Registratie toevoegen
+> bcrypt en jsonwebtoken installeren voor beveiliging:
+> registratie in routes/userRoutes.js implementeren
+> login in routes/userRoutes.js implementeren
+
+5. Feedback? 
+
