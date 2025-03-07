@@ -405,3 +405,7 @@ Kate wil haar creaties delen, Nicolas bekijkt liever die van anderen, en Miel zo
 
 **Manier om cocktails op te slaan**
 Kate en Nicolas willen hun favorieten makkelijk terugvinden, en Miel vindt een persoonlijk receptenboek handig.
+
+## **Low-fi finaal schermen** 
+![image](https://github.com/user-attachments/assets/55065c01-e692-4bea-bb2c-7b805784bf60)
+
