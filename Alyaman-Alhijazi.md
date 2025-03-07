@@ -112,6 +112,7 @@ We willen dat gebruikers cocktails kunnen zoeken door een naam in te typen of ee
 * MongoDB $regex wordt gebruikt om flexibel te zoeken op tekst.
 
 **Backend (Express) route:** _Bron is: https://www.geeksforgeeks.org/mongodb-regex/_
+
 app.get('/api/cocktails/search', async (req, res) => {
     const { name, ingredient } = req.query;
     let query = {};
@@ -131,6 +132,7 @@ Gebruikers kunnen een beoordeling (1-5 sterren) geven aan cocktails.
 * Bij elke beoordeling wordt het gemiddelde opnieuw berekend.
 
 **Backend route** _GPT_
+
 app.post('/api/cocktails/rate', async (req, res) => {
     const { cocktailId, rating, userId } = req.body;
 
@@ -154,10 +156,11 @@ De gebruiker kan een willekeurige cocktail laten genereren.
 * MongoDB gebruikt $sample om willekeurig een cocktail te kiezen.
 
 **Backend route**
-app.get('/api/cocktails/random', async (req, res) => {
-    const cocktail = await Cocktail.aggregate([{ $sample: { size: 1 } }]);
-    res.json(cocktail);
-})
+
+`app.get('/api/cocktails/random', async (req, res) => {`
+    `const cocktail = await Cocktail.aggregate([{ $sample: { size: 1 } }]);`
+    `res.json(cocktail);`
+`})`
 
 **Frontend knop**
 idk yet----
@@ -190,7 +193,7 @@ Sorteren
 
 **Backend route**
 
-app.get('/api/cocktails', async (req, res) => {
+`app.get('/api/cocktails', async (req, res) => {
     let query = {};
     if (req.query.alcohol) query.alcoholType = req.query.alcohol;
     if (req.query.glass) query.glassType = req.query.glass;
@@ -200,4 +203,19 @@ app.get('/api/cocktails', async (req, res) => {
     if (req.query.sort) cocktails = cocktails.sort((a, b) => b[req.query.sort] - a[req.query.sort]);
 
     res.json(cocktails);
-});
+});`
+
+### Evaluatie van de technieken
+# 📌 Kritische Evaluatie van Technische Oplossingen
+
+| Functionaliteit                     | Oplossing         | Alternatief | Beoordeling |
+|--------------------------------------|------------------|-------------|-------------|
+| **Zoekfunctie (Cocktail op naam/alcoholsoort)** | MongoDB `$regex` voor flexibele zoekopdrachten | Full-text search | ✅ `$regex` is eenvoudig en effectief. |
+| **Beoordelingssysteem (Sterren geven)** | MongoDB-array met ratings + gemiddeld berekenen | Externe review API (bv. Trustpilot) | ✅ Directe opslag in database is efficiënt. |
+| **Random Cocktail Button** | MongoDB `$sample` om een willekeurige cocktail te kiezen | Genereren op basis van timestamp | ✅ `$sample` is eenvoudig. |
+| **Recepten uploaden (met afbeelding)** | Multer voor lokale opslag of Cloudinary voor externe opslag | Amazon S3 | ✅ Cloudinary is schaalbaar en eenvoudig, maar vereist een API-key. dus gebruiken wij Multer |
+| **Filters (op alcoholsoort, glas, sterkte)** | MongoDB `$match` + frontend filters | GraphQL met custom resolvers | ✅ MongoDB filtering is snel en eenvoudig te implementeren. |
+| **Sorteren (op beoordeling, sterkte)** | MongoDB `$sort` | Idk yet---- | ✅ Backend sorting is efficiënter |
+| **Authenticatie (gebruikersaccounts)** | JWT voor token-based authenticatie en bcyrpt voor hashing| OAuth (Google/Facebook login) | ✅ JWT is eenvoudig en veilig. |
+| **Cocktails opslaan (favorietenlijst)** | MongoDB-relatie tussen users en cocktails | idk yet----| ✅ MongoDB-opslag is persistent, maar vereist databasebeheer. |
+
