@@ -44,5 +44,7 @@ Daarna werkte ik het low-fi ontwerp uit dat we samen hadden bedacht. We wilden d
 
 Daarnaast maakten we ook een inspiration wall. Door screenshots van andere cocktail-apps te verzamelen, kregen we een beter inzicht in welke ontwerpen en functies goed werken. Dit hielp ons bij het bepalen van de stijl en functionaliteiten die we in onze eigen app wilden toepassen.
 
-## **Verdipen**
+## **Verdiepen**
+Een van de oefeningen in de eerste les van week vier ging over de loading state. Ik paste toe wat ik in deze oefening had geleerd door gegevens op te halen van de Pokémon-website. Hierbij probeerde ik opnieuw gegevens van de ene functie naar de andere door te geven.
+![image](https://github.com/user-attachments/assets/b0c36943-868c-4aa0-bba4-67943294c234)
 
