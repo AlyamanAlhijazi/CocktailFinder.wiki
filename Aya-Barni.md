@@ -1,5 +1,11 @@
 
 # Week 3
+Aan het begin van de derde week vormden we ons team en besloot iedereen of hij/zij verder wilde gaan met Back-End of Front-End.
+Vervolgens brainstormden we over ons projectidee en overwogen we drie opties. We kozen ervoor om een app te ontwikkelen voor cocktailrecepten. Daarna gingen we op zoek naar een geschikte API voor de app, maar we konden geen volledig gratis optie vinden, dus besloten we er een te kopen.
+
+Ondertussen was ik individueel bezig mijn kennis van JavaScript te verbeteren. Ik heb nog steeds moeite met JavaScript en heb het gevoel dat ik tekortschiet, dus ben ik begonnen met het bekijken van video's over loops om mijn begrip te versterken.
+
+
 
 ## **Na feedback**
 
@@ -31,4 +37,12 @@ De toevoegingen die ik aan low-fi schets heb gemaakt:
 
 
 # week 4 
+
+## **Visuele ontwerpen**
+Tijdens de vierde week nam ik de taak op me om te ontwerpen in Figma. We verzamelden alle low-fi schetsen die we hadden gemaakt, identificeerden de belangrijkste functies die we hadden gekozen en testten deze met verschillende gebruikers.
+Daarna werkte ik het low-fi ontwerp uit dat we samen hadden bedacht. We wilden dit in Figma ontwerpen omdat het ons de mogelijkheid gaf om te zien hoe de elementen samen zouden komen, hoe de ruimtes eruit zouden zien en hoe de pagina’s konden worden ingedeeld.
+
+Daarnaast maakten we ook een inspiration wall. Door screenshots van andere cocktail-apps te verzamelen, kregen we een beter inzicht in welke ontwerpen en functies goed werken. Dit hielp ons bij het bepalen van de stijl en functionaliteiten die we in onze eigen app wilden toepassen.
+
+## **Verdipen**
 
