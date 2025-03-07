@@ -7,7 +7,7 @@ Ondertussen was ik individueel bezig mijn kennis van JavaScript te verbeteren. I
 
 
 
-## **Na feedback**
+## **Na feedback 28 februari**
 
 Helaas kon ik niet aanwezig zijn bij de feedbacksessie door een roosterconflict. Mijn teamleden hebben me echter op de hoogte gebracht van de belangrijkste punten die werden genoemd. Ik ben toen op zoek gegaan naar nieuwe ideeën om ons project te verbeteren en het te onderscheiden van andere soortgelijke toepassingen:
 
@@ -48,3 +48,9 @@ Daarnaast maakten we ook een inspiration wall. Door screenshots van andere cockt
 Een van de oefeningen in de eerste les van week vier ging over de loading state. Ik paste toe wat ik in deze oefening had geleerd door gegevens op te halen van de Pokémon-website. Hierbij probeerde ik opnieuw gegevens van de ene functie naar de andere door te geven.
 ![image](https://github.com/user-attachments/assets/b0c36943-868c-4aa0-bba4-67943294c234)
 
+## **Vragen aan docenten**
+1-Op de receptpagina hebben we een share-icoon toegevoegd om het recept te delen, maar hoe werkt dat precies? Is het de HTTP-link die gedeeld wordt?
+2-Hoe worden de gegevens opgehaald wanneer de gebruiker zijn eigen recept maakt?
+
+
+## **Na Feedback 7 maart**
