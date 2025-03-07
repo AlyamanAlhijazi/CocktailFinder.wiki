@@ -406,6 +406,23 @@ Kate wil haar creaties delen, Nicolas bekijkt liever die van anderen, en Miel zo
 **Manier om cocktails op te slaan**
 Kate en Nicolas willen hun favorieten makkelijk terugvinden, en Miel vindt een persoonlijk receptenboek handig.
 
-## **Low-fi finaal schermen** 
+## **Low-fi schermen in Figma** 
+-Home pagina:
+
+Dit is het startscherm van de app waar gebruikers door cocktails kunnen bladeren. Gebruikers kunnen zoeken naar een cocktail, de populairste cocktails bekijken of een willekeurige cocktail kiezen via de knop "I'd like a suprise!". Er is ook een sectie "All Cocktails" die alle beschikbare cocktails toont.
+-Detail pagina:
+
+Op deze pagina kunnen gebruikers meer informatie zien over een specifieke cocktail, zoals de naam, het type glas, en een korte uitleg. De gebruiker kan de ingrediënten en stappen voor het maken van de cocktail bekijken via de tabs "Ingredients" en "Steps". Daarnaast kunnen ze de cocktail beoordelen met sterren.
+
+-Profiel pagina:
+
+Dit scherm toont de profielfoto en naam van de gebruiker. Het geeft een overzicht van het profiel zonder extra details. Er is een "Instellingen" knop waarmee de gebruiker zijn of haar profiel kan bewerken.
+-Profiel bewerken (pop-up):
+
+Wanneer de gebruiker op "Instellingen" klikt, verschijnt er een pop-up waarin ze hun gebruikersnaam, naam, geboortedatum en e-mailadres kunnen wijzigen. Er zijn knoppen om de wijzigingen op te slaan ("Save") of te annuleren ("Edit").
+
+-Recept maken pagina:
+
+Dit scherm biedt de mogelijkheid om een nieuw cocktailrecept aan te maken. Gebruikers moeten de naam van de cocktail, het type glas, of het alcoholisch of niet-alcoholisch is, en de ingrediënten invullen. Daarnaast kunnen ze een foto van de cocktail uploaden en de stappen voor het maken van de cocktail toevoegen. Het scherm bevat knoppen voor het opslaan of annuleren van het recept.
 ![image](https://github.com/user-attachments/assets/55065c01-e692-4bea-bb2c-7b805784bf60)
 
