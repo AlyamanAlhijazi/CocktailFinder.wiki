@@ -557,3 +557,15 @@ Wanneer de gebruiker op "Instellingen" klikt, verschijnt er een pop-up waarin ze
 Dit scherm biedt de mogelijkheid om een nieuw cocktailrecept aan te maken. Gebruikers moeten de naam van de cocktail, het type glas, of het alcoholisch of niet-alcoholisch is, en de ingrediënten invullen. Daarnaast kunnen ze een foto van de cocktail uploaden en de stappen voor het maken van de cocktail toevoegen. Het scherm bevat knoppen voor het opslaan of annuleren van het recept.
 ![image](https://github.com/user-attachments/assets/55065c01-e692-4bea-bb2c-7b805784bf60)
 
+## Styling
+
+Zoals eerder benoemt, willen wij voor een beetje een 'summer cocktail' vibe gaan. Hierbij hebben wij wat kleuren uitgekozen die wij wel denken te passen hierbij.
+
+![mogelijkstijlblad](https://github.com/user-attachments/assets/16ed3b1f-6589-43c1-b389-58d6ecb8baca)
+
+Deze kleuren brengen volgens ons het beste dit zomerse gevoel over en nodigen uit om op de site te blijven
+
+We willen ook nog even met de doelgroep dubbel checken of zij deze kleuren goed vinden passen, of zij misschien een ander beeld erbij hebben
+ 
+
+
