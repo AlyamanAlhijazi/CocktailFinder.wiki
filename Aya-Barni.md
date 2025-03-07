@@ -54,3 +54,14 @@ Een van de oefeningen in de eerste les van week vier ging over de loading state.
 
 
 ## **Na Feedback 7 maart**
+Over het algemeen was de feedback bemoedigend en motiveerde deze om verder te gaan. Er zijn enkele wijzigingen in het ontwerp doorgevoerd, die ik in de volgende les zal implementeren.
+
+Tijdens de feedback vroeg ik hoe het delen van een recept het beste kan worden aangepakt. Is het idee dat bij het klikken op het deelpictogram de link automatisch wordt gekopieerd? Of moeten er meteen suggesties verschijnen voor contacten en beschikbare deelopties?
+
+Het antwoord was dat dit kan worden gerealiseerd via:
+
+-Parameters
+-Domein
+-ID
+Of door een dynamische URL te genereren met requireparameters.
+De term die ik verder kan onderzoeken is: "require parameters URL".
