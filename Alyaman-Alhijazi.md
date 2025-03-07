@@ -205,8 +205,7 @@ Sorteren
     res.json(cocktails);
 });`
 
-### Evaluatie van de technieken
-# 📌 Kritische Evaluatie van Technische Oplossingen
+### Evaluatie van de technieken en oplossingen
 
 | Functionaliteit                     | Oplossing         | Alternatief | Beoordeling |
 |--------------------------------------|------------------|-------------|-------------|
