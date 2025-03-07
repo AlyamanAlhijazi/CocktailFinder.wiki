@@ -568,4 +568,15 @@ Deze kleuren brengen volgens ons het beste dit zomerse gevoel over en nodigen ui
 We willen ook nog even met de doelgroep dubbel checken of zij deze kleuren goed vinden passen, of zij misschien een ander beeld erbij hebben
  
 
+## **Feedback 7 maart**
+Over het algemeen hebben we zeer goede feedback ontvangen en kunnen we hiermee verder.
+Op de receptenpagina is het een goed idee om de uitklapbare weergave voor ingrediënten en stappen weg te laten. Omdat deze onderdelen inhoudelijk belangrijk zijn, is het beter om ze gedetailleerd en volledig weer te geven. Dit maakt het duidelijker voor de gebruiker en vaak wordt de dropdowm menu gebruikt om dingen te selecteren. Op basis van de feedback moet deze pagina opnieuw worden ontworpen.
+
+Wat betreft het begin van het programmeerproces vroegen we hoe we het beste konden starten. Het antwoord was om te beginnen met de volgende indeling:
+
+1-API-oproep
+2-Alle cocktailsoorten binnen halen. 
+3-Receptenpagina (weergave en functionaliteit).
+4-Alles met betrekking tot inloggen.
+5-Top rated cocktails.
 
