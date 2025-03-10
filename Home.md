@@ -580,3 +580,11 @@ Wat betreft het begin van het programmeerproces vroegen we hoe we het beste kond
 4-Alles met betrekking tot inloggen.
 5-Top rated cocktails.
 
+## Verdeling features
+
+
+**Alyaman** - Login en registratie
+**Mariska** - Zoek functie
+**Aya** - Sharing
+**Rens** - Uploaden eigen recept
+
