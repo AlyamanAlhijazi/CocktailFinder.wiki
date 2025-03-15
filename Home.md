@@ -589,3 +589,19 @@ Wat betreft het begin van het programmeerproces vroegen we hoe we het beste kond
 **Aya** - Sharing
 **Rens** - Templates
 
+## Definitieve styling
+We hebben nog gevraagd aan onze doelgroep of zij de kleuren die wij kiezen passen bij de site die we willen bouwen. Daar kregen we te horen dat de kleuren wel erbij passen, maar ze vinden het belangrijk dat de app niet overdreven kleurrijk is. Daarom hebben wij besloten om de app wel een minimalistische feel te geven: alleen elementen zoals buttons, nav bar etc. zullen een van de kleuren hebben. De achtergrond zal waarschijnlijk wit zijn. 
+
+Vervolgens moesten we een besluit maken op het lettertype, we hebben meerdere uitgekozen en uitgeprobeerd, en uiteindelijk eentje gekozen.
+
+### Lobster
+Lobster heeft een sierlijke, handgeschreven stijl die een vintage en klassieke uitstraling geeft. We vonden het in eerste instantie goed passen bij het speelse en tropische thema van onze app, maar tijdens tests merkten we dat het minder goed leesbaar was in langere teksten. Bovendien gaf het een te informele uitstraling, terwijl we een balans wilden tussen speels en modern.
+
+### Montserrat
+Montserrat is een modern en strak lettertype dat er professioneel uitziet. Het zou een goede keuze zijn geweest als we een meer luxe en high-end uitstraling wilden, zoals bij een exclusieve cocktailbar. Maar omdat onze app een relaxte en toegankelijke sfeer moet hebben, vonden we het te formeel en niet speels genoeg.
+
+### Pacifico
+Pacifico heeft een handgeschreven, bijna tropische uitstraling, wat op het eerste gezicht goed leek te passen bij het thema van de app. Toch merkten we dat het in de interface al snel onduidelijk werd, vooral bij kleine teksten. Ook gaf het een iets te losse, bijna rommelige uitstraling, waardoor het niet goed aansloot bij de moderne en georganiseerde opzet van onze app.
+
+### Definitieve font
+Uiteindelijk hebben we besloten om het lettertype Nunito te gebruiken, Nunito heeft een ronde en zachte uitstraling, wat zorgt voor een toegankelijke en uitnodigende sfeer. Dit past goed bij de speelse en tropische uitstraling van onze site. Ook is het lettertype goed leesbaar, wat belangrijk is voor onze gebruiker als zij een recept willen volgen.
