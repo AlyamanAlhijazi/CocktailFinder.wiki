@@ -35,3 +35,6 @@ Bij het maken van de home page had ik nog moeite met het bedenken van hoe wij he
 - Hebben wij goed genoeg beargumenteerd waarom wij elke feature in de app verwerken?
 - Zijn er dingen in ons concept van de site, die heel lastig of niet reëel zouden kunnen zijn met uitwerken?
 
+## Week 5
+Deze week heb ik nog definitieve stippen op de styling gezet, 
+
