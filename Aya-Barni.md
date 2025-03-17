@@ -74,4 +74,6 @@ Daarna ben ik begonnen met de startpagina. Tot nu toe heb ik de navigatiebalk af
 Maar er trad een fout op tijdens het uploaden van de lokale code naar github. 
 Ik heb al een afbeelding van hoe de homepagina er nu uitziet.
 
+![image](https://github.com/user-attachments/assets/72a0c3ac-8358-40f5-9109-b9bdefabc231)
+
 ![image](https://github.com/user-attachments/assets/55cfb4f8-8954-47f8-8789-69d9a21cea48)
