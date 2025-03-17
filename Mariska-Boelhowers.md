@@ -17,4 +17,4 @@ eerst heb ik gekeken wat alle opties voor het filteren zijn en of je meerdere fi
 opties filteren: ingredient(en) , alcoholisch , categorie , glas
 ook kunnen we populaire, random of niewste cocktails zoeken
 
-het is mij niet gelukt om meerdere filters direct in de link van de API op te nemen dus ben ik bezig met wat functies maken om zelf de data die opgehaald wordt te kunnen filteren. Ik heb besloten zelf de filters te gaan maken om dit probleem op te lossen
+het is mij niet gelukt om meerdere filters direct in de link van de API op te nemen dus ben ik bezig met wat functies maken om zelf de data die opgehaald wordt te kunnen filteren. ik weet alleen niet of dit de beste manier is om dit op te lossen
