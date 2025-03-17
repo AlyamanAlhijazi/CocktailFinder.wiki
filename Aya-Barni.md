@@ -65,3 +65,13 @@ Het antwoord was dat dit kan worden gerealiseerd via:
 -ID
 Of door een dynamische URL te genereren met requireparameters.
 De term die ik verder kan onderzoeken is: "require parameters URL".
+
+# week 5
+Aan het begin van de vijfde week heb ik gewerkt aan een semi-high-fi versie. Vooral voor de inlogpagina's.
+![image](https://github.com/user-attachments/assets/7189a0e8-97b8-4457-add6-f9b18941ce66)
+
+Daarna ben ik begonnen met de startpagina. Tot nu toe heb ik de navigatiebalk afgemaakt. Het kostte me veel tijd om de gebogen vorm onder de downloadknop voor recepten te krijgen. Ik heb gezocht naar vergelijkbare posities en het hielp niet, uiteindelijk heb ik besloten om de svg in vectoren te tekenen, het in de code te laden en het een achtergrondkleur te geven.
+Maar er trad een fout op tijdens het uploaden van de lokale code naar github. 
+Ik heb al een afbeelding van hoe de homepagina er nu uitziet.
+
+![image](https://github.com/user-attachments/assets/55cfb4f8-8954-47f8-8789-69d9a21cea48)
