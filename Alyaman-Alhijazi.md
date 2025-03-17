@@ -289,4 +289,7 @@ Tijdens de ontwikkeling van deze functionaliteit heb ik strategische hulp gevraa
 2. Wat is Indexering precies?
 3. Hoe kan ik filteropties dynamisch updaten op basis van beschikbare cocktails in de database?
 
+### taken:
+1. Wachtwoord vergeten feature.
+2. Reviews.
 
