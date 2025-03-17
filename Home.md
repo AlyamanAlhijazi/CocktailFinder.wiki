@@ -605,3 +605,12 @@ Pacifico heeft een handgeschreven, bijna tropische uitstraling, wat op het eerst
 
 ### Definitieve font
 Uiteindelijk hebben we besloten om het lettertype Nunito te gebruiken, Nunito heeft een ronde en zachte uitstraling, wat zorgt voor een toegankelijke en uitnodigende sfeer. Dit past goed bij de speelse en tropische uitstraling van onze site. Ook is het lettertype goed leesbaar, wat belangrijk is voor onze gebruiker als zij een recept willen volgen.
+
+## Uploaden van recepten
+We wilden natuurlijk de feature hebben dat gebruikers hun eigen recepten kunnen uploaden. Hierbij willen we dat de gebruiker een naam, een foto, de instructies, en de ingrediënten kunnen uploaden. Voor het uploaden van een foto moeten we gebruik maken van multer. Die slaat fotos op in en koppelt deze aan de informatie in de database. 
+
+We hebben hiervoor een schema aangemaakt voor de 'userCocktail' deze kunnen we mogelijk nog aanpassen, zodat wij ook later de informatie op een juiste manier kunnen displayen. Momenteel ziet dit schema er zo uit:
+<img width="384" alt="Screenshot 2025-03-17 at 11 27 55" src="https://github.com/user-attachments/assets/041f4c38-fd24-4ad5-a2c6-d46d7ee2c364" />
+Maar wij weten nog niet zeker of de tags goed zijn momenteel, vooral bij ingrediënten en measurements, want bij de data in onze API wordt elk ingredient en de measurement in een aparte tag gezet en wij weten niet zeker hoe wij dit het beste gaan na bootsen in ons eigen schema. 
+
+Vervolgens, als de gebruiker een cocktail heeft ingevuld, wordt deze gedisplayed op een aparte pagina met alle gebruikerscocktails. Eerst wilden we niet per se dat hier een aparte pagina voor zou werden aangemaakt. Maar we willen graag feedback hier op ontvangen, om te kijken wat andere mensen fijn zouden vinden.
