@@ -241,3 +241,52 @@ Sorteren
 
 5. Feedback? 
 
+
+# Week 5
+De afgelopen week heb ik gewerkt aan het ontwikkelen van de gebruikersauthenticatie voor onze CocktailFinder-applicatie. Dit omvatte de registratie, inloggen en uitloggen van gebruikers met een goed doordachte sessiehandling.
+
+## Prototypen
+### Functionaliteiten die ik heb ontwikkeld:
+* ✔ Registratie: Gebruikers kunnen een account aanmaken en worden automatisch doorgestuurd naar de loginpagina.
+* ✔ Inloggen: Geverifieerde gebruikers kunnen inloggen en krijgen toegang tot hun profiel.
+* ✔ Sessiebeheer: Na succesvolle login wordt een sessie aangemaakt om de gebruiker ingelogd te houden.
+* ✔ ❌ Uitloggen: Gebruikers kunnen hun sessie beëindigen met een logout-knop.
+* ✔ Error-handling: Feedbackberichten voor incorrecte invoer en serverfouten.
+
+### verdiepingen in technologieën en methoden:
+Tijdens de ontwikkeling heb ik me verdiept in verschillende methodes voor authenticatie, waaronder:
+* JWT (JSON Web Token)
+* Sessions (Sessies via Express-session)
+
+**Keuze: Sessies vs. JWT**
+Na een afweging heb ik gekozen voor sessies in plaats van JWT, omdat:
+* ✅ Overgelegd met Danny en kwam achter dat JWT vooral handig voor gevoelige functies zoals chatten.
+* ✅ JWT is vooral handig voor API’s en single-page applications waar stateless authenticatie nodig is.
+* ✅ Sessies maken gebruik van cookies en slaan minder gevoelige data op aan de clientzijde, wat veiliger is.
+
+**De routes die ik heb ontwikkeld voor deze functionaliteiten zijn:**
+* POST /users/register – Verwerkt gebruikersregistratie, versleutelt wachtwoorden en slaat gebruikers op in de database.
+* POST /users/login – Controleert gebruikersgegevens, vergelijkt wachtwoorden en start een sessie.
+* POST /logout – Beëindigt de sessie en redirect naar de homepage.
+
+**Error-handling: Ik heb verschillende foutmeldingen geïmplementeerd, zoals:**
+❌ **Onvolledige invoer** – wanneer een gebruiker velden leeg laat.
+❌ **Bestaand account **– wanneer een e-mailadres al geregistreerd is.
+❌ **Verkeerd wachtwoord **– wanneer de ingevoerde gegevens niet kloppen.
+
+### Beoordeling:
+Het authenticatie prototype is nog niet volledig functioneel, de registratie en inloggen naast errorhandeling zijn goed geoptimaliseerd en gebruiksvriendelijk, waardoor het concept volledig tot leven komt en klaar is voor stakeholders.
+wat nog ontbreekt en waar ik vast loops dat eredirectie na het inloggen naar de profile pagina nog niet werkt.
+
+## Samen Ontwerpen
+Tijdens de ontwikkeling van deze functionaliteit heb ik strategische hulp gevraagd aan:
+👥 **Teamleden** – om te overleggen over de beste aanpak voor sessiebeheer.
+👨‍🏫**Docenten** – voor advies over het verschil tussen sessies en JWT en best practices voor authenticatie in ons project.
+📚 **Online bronnen** – documentatie van Express-session en bcrypt voor wachtwoordversleuteling.
+
+### Hulpvragen die ik wil stellen:
+1. Hoe implementeer ik filters die meerdere alcoholsoorten tegelijk kunnen selecteren zonder dat het UI beïnvloedt? beter een dropdown met checkboxes of pill filter?
+2. Wat is Indexering precies?
+3. Hoe kan ik filteropties dynamisch updaten op basis van beschikbare cocktails in de database?
+
+
