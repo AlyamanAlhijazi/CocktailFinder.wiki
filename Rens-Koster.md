@@ -41,3 +41,8 @@ Deze week heb ik nog definitieve stippen op de styling gezet, zoals het checken 
 Daarnaast heb ik ervoor gezorgd dat de views correct gelinkt werden met de desbetreffende ejs pagina. Dit ging goed voor de pagina's naast de pagina's die informatie van de API gebruikten. Na het opzoeken, kwam ik erachter dat ik was vergeten om bij app.get de API nog niet eens had aangesproken. Door dit toe te voegen laadde de pagina correct. Voor nu heb ik bij deze pagina wat simpele css toegevoegd zodat het er wat cleaner uitzag.
 
 Ook heb ik ervoor gezorgd dat mensen hun eigen recepten kunnen uploaden m.g.v. multer, zodat ze ook fotos kunnen toevoegen. Dit process ging best soepel, omdat ik een goeie site had gevonden die het stap voor stap [uitlegde](https://medium.com/swlh/how-to-upload-image-using-multer-in-node-js-f3aeffb90657). Het is nog niet helemaal perfect, want de labels die ik heb gebruikt voor het form sluiten nog niet aan op ons gewenste eindresultaat. Ook wil ik nog dat wanneer een gebruiker een recept heeft geüpload, dat hij wordt geredirect naar alle geüploade recepten. Heb alleen nog geen tijd gehad om dit te configureren. 
+
+### vragen feedback
+- apart user cocktail scherm
+- hoe het usercocktail schema
+- cocktail matching op basis van opgeslagen
