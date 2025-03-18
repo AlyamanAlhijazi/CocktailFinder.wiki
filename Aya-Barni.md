@@ -77,3 +77,10 @@ Ik heb al een afbeelding van hoe de homepagina er nu uitziet.
 ![image](https://github.com/user-attachments/assets/72a0c3ac-8358-40f5-9109-b9bdefabc231)
 
 ![image](https://github.com/user-attachments/assets/55cfb4f8-8954-47f8-8789-69d9a21cea48)
+
+
+## **Na Feedback 17 maart**
+-In het begin is het een goed idee om foto's te maken van elk stadium of elke ontwikkeling, zodat wanneer de presentatie wordt gemaakt, het duidelijker is voor het publiek.
+-Als de server draait, controleer dan of de grootte of vorm van de knop Recept toevoegen geschikt is of moet worden aangepast.
+-Het is goed om de kleuren en hun consistentie te heroverwegen, vooral met betrekking tot de pictogrammen en de kleur van de navigatiebalk.
+-Ik heb de root gebruikt, dus het is een goed idee om deze te hergebruiken voor alle elementen, zodat wanneer ik ze wil veranderen, dit voor allemaal geldt.
