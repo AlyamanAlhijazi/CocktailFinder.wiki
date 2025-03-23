@@ -46,3 +46,7 @@ Ook heb ik ervoor gezorgd dat mensen hun eigen recepten kunnen uploaden m.g.v. m
 - apart user cocktail scherm
 - hoe het usercocktail schema
 - cocktail matching op basis van opgeslagen
+
+## Week 6
+### vragen feedback
+-In welke mate uitleggen wat je heb gedaan wiki/persoonlijke wiki
