@@ -48,5 +48,12 @@ Ook heb ik ervoor gezorgd dat mensen hun eigen recepten kunnen uploaden m.g.v. m
 - cocktail matching op basis van opgeslagen
 
 ## Week 6
+Ik heb ervoor gezorgd dat zowel API-cocktails als cocktails uit de database correct worden weergegeven op de instructiepagina. Dit was nog best een gedoe, het lukte mij om of de API cocktails te laten laden OF de database cocktails. Ik had een functie die, naar mijn mening, had moeten werken, maar hij bleef bij de database cocktails aangeven dat hij de cocktail niet kon vinden. De uiteindelijke oplossing hiervoor, was om bij het cocktailschema aan te geven in welke collection ze terecht kwamen. Nadat ik dat had toegevoegd laadden ze bijna volledig in, maar ik was nog niet klaar omdat de afbeeldingen van nieuw geüploade cocktails niet wilden laden. Uiteindelijk bleek dat het pad naar de afbeeldingen verkeerd werd opgeslagen in de database. Door dit te corrigeren en ervoor te zorgen dat ze op de juiste manier werden opgehaald, is dit probleem gefixt.
+
+Ook heb ik op basis van het nieuwe cocktailschema dat wij hebben gemaakt de upload pagina gestyled. Ik wilde toevoegen dat wanneer de gebruiker een afbeelding uploadde hij/zij deze afbeelding als preview kon zien. Ik wilde de uploadknop er als een grote vierkante knop laten uitzien die ook verdwijnt zodra een afbeelding is geüpload. Dit bleek eerst niet goed te werken omdat de knop niet wegging na het uploaden, maar door JavaScript toe te voegen die de knop verbergt na het selecteren van een afbeelding, werkte het wel. Ook zorgt deze javascript ervoor dat hij de preview toont van de afbeelding
+
+Daarnaast heb ik een "Surprise Me!" knop toegevoegd op de homepage. Deze kiest willekeurig een cocktail uit de database of API en stuurt de gebruiker naar de instructiepagina. Ik vond het lastig om de code te bedenken die ervoor zorgt dat hij of uit de database of uit de API  een cocktail kiest. Heb uiteindelijk een if gebruikt die een 1/10 kans heeft om iets uit de database te halen, anders kiest hij een cocktail uit de API. Toen ik deze feature toevoegde, kreeg ik ineens een ERR_CONNECTION_REFUSED error bij elke instructiepagina. Na wat debuggen kwam ik erachter dat de server crashte door een fout in de nieuwe route. Dit heb ik opgelost door de route goed te structureren en te checken of de juiste data werd meegegeven aan het ejs file.
+
 ### vragen feedback
 -In welke mate uitleggen wat je heb gedaan wiki/persoonlijke wiki
+-Waarom linkt javascript niet met deze pagina
