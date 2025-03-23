@@ -609,21 +609,23 @@ Maar wij weten nog niet zeker of de tags goed zijn momenteel, vooral bij ingredi
 
 Vervolgens, als de gebruiker een cocktail heeft ingevuld, wordt deze gedisplayed op een aparte pagina met alle gebruikerscocktails. Eerst wilden we niet per se dat hier een aparte pagina voor zou werden aangemaakt. Maar we willen graag feedback hier op ontvangen, om te kijken wat andere mensen fijn zouden vinden.
 
-# Week 6
+### Week 6
+
 ## Verbetering uploaden van cocktails
-Zoals vorige week benoemt, willen wij het cocktail schema aanpassen zodat hij beter aansluit op de data van de API. Dit hebben wij ervan gemaakt: 
+
+Zoals vorige week benoemd, willen wij het cocktail-schema aanpassen zodat het beter aansluit op de data van de API. Dit hebben wij ervan gemaakt:
 
 <img width="196" alt="Screenshot 2025-03-23 at 15 42 59" src="https://github.com/user-attachments/assets/fc805ee5-56dd-423b-952b-d3ed875690d2" />
+De tags die wij nu gebruiken komen beter overeen met de API. Dit zorgt ervoor dat we de data van user cocktails op dezelfde manier kunnen weergeven als die van de API-cocktails. Voor dit geüpdatete schema hebben wij ook een vernieuwd uploadformulier nodig. Hier kan de gebruiker de naam, foto, instructies, etc. toevoegen. Bij het ingrediënten-gedeelte kan hij/zij op een knop klikken om een ingrediënt toe te voegen of te verwijderen. Per ingrediënt geeft hij/zij dan aan hoeveel en in welke eenheid deze hoeveelheid is. Ook geeft hij/zij aan of het een alcoholisch ingrediënt is en hoe sterk het is. Dit kunnen wij later gebruiken om de drankjes te sorteren op sterkte.
 
-De tags die wij nu gebruiken komen meer overeen met de API, dit zorgt ervoor dat we de data van user cocktails ook op dezelfde manier kunnen displayen als de data van de API cocktails. Voor dit updated schema hebben wij ook een updated upload formulier nodig. Hier kan de gebruiker de naam, foto, instructies etc. toevoegen en bij het ingrediënten deel kan hij/zij op een knop klikken om een ingredient toe te voegen of te verwijderen. Per ingredient geeft hij/zij dan aan hoeveel en in welke unit deze hoeveelheid is. Ook geeft hij/zij aan of het een alchoholisch ingredient is en de sterkte hiervan. Dit kunnen wij later gebruiken om de drankjes te sorteren op sterkte.
+##Detail-/instructiepagina
 
-## detail/instructie pagina
-De gebruiker wilt natuurlijk de instructies van de cocktail zien om de cocktail te bereiden. Daarvoor moet het natuurlijk wel de goeie cocktail tonen op onze instructies.ejs file. Deze instructie pagina heeft voor nu alleen nog de naam, foto, ingrediënten en instructies. Later willen wij ook een knop dat je hem kan opslaan toevoegen, share optie toevoegen en een optie om hem te beoordelen. 
+De gebruiker wil natuurlijk de instructies van de cocktail zien om deze te bereiden. Daarvoor moet natuurlijk wel de juiste cocktail worden getoond op onze instructies.ejs-pagina. Deze instructiepagina bevat nu alleen nog de naam, foto, ingrediënten en instructies. Later willen wij ook een knop toevoegen waarmee je de cocktail kunt opslaan, een share-optie en een mogelijkheid om hem te beoordelen.
 
-Ook willen wij dat de gebruiker instructies OF ingrediënten kan zien, dus niet tegelijk. De gebruiker zal hiervoor een knop hebben om over te schakelen. Dit willen wij omdat wij het zo overzichtelijk mogelijk willen hebben voor de gebruiker om het recept te volgen. Momenteel lopen wij alleen tegen een probleem aan waardoor de javascript niet correct linkt met de pagina en wij daarom kunnen wij dit nog niet maken.
+Daarnaast willen wij dat de gebruiker óf de instructies óf de ingrediënten kan zien, maar niet allebei tegelijk. De gebruiker krijgt hiervoor een knop om tussen deze weergaven te wisselen. Dit doen we om het recept zo overzichtelijk mogelijk te houden. Momenteel lopen we alleen tegen een probleem aan waarbij de JavaScript niet correct linkt met de pagina, waardoor we dit nog niet kunnen implementeren.
 
-## Random cocktail generator
-Uit onze interviews aan het begin van het project kwamen wij er achter dat er behoefte was aan een optie om een cocktail te laten gekozen worden. Daarom hadden wij in onze hi-fi schermen een random cocktail knop verwerkt. Zo kon de gebruiker, wanneer ze geen idee hebben wat ze willen maken, een random cocktail krijgen om te maken. 
+##Random cocktail generator
 
-Daarna was het een kwestie van deze in de site te programmeren. Wanneer een gebruiker op de knop klikt, worden zij gestuurd naar /random. In deze route zit een functie, die een 10% kans geeft om een user cocktail te laten zien en anders een API cocktail. Dit hebben wij zo gedaan omdat er veel meer API cocktails zijn in vergelijking met user cocktails en zo krijgt de gebruiker niet alleen maar dezelfde. Deze renderd vervolgens de instructie pagina met deze random cocktail.
+Uit onze interviews aan het begin van het project kwamen we erachter dat er behoefte was aan een optie om een cocktail te laten kiezen. Daarom hadden wij in onze hi-fi schermen een "random cocktail"-knop verwerkt. Zo kan de gebruiker, wanneer hij/zij geen idee heeft wat te maken, een willekeurige cocktail krijgen.
 
+Daarna was het een kwestie van deze functionaliteit in de site programmeren. Wanneer een gebruiker op de knop klikt, wordt hij/zij doorgestuurd naar /random. In deze route zit een functie die een 10% kans geeft om een user cocktail te tonen; anders wordt een API-cocktail gekozen. Dit hebben we zo gedaan omdat er veel meer API-cocktails zijn in vergelijking met user cocktails. Zo krijgt de gebruiker niet steeds dezelfde cocktails te zien. Vervolgens wordt de instructiepagina met deze random cocktail gerenderd.
