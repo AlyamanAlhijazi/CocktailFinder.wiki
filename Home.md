@@ -616,6 +616,7 @@ Vervolgens, als de gebruiker een cocktail heeft ingevuld, wordt deze gedisplayed
 Zoals vorige week benoemd, willen wij het cocktail-schema aanpassen zodat het beter aansluit op de data van de API. Dit hebben wij ervan gemaakt:
 
 <img width="196" alt="Screenshot 2025-03-23 at 15 42 59" src="https://github.com/user-attachments/assets/fc805ee5-56dd-423b-952b-d3ed875690d2" />
+
 De tags die wij nu gebruiken komen beter overeen met de API. Dit zorgt ervoor dat we de data van user cocktails op dezelfde manier kunnen weergeven als die van de API-cocktails. Voor dit geüpdatete schema hebben wij ook een vernieuwd uploadformulier nodig. Hier kan de gebruiker de naam, foto, instructies, etc. toevoegen. Bij het ingrediënten-gedeelte kan hij/zij op een knop klikken om een ingrediënt toe te voegen of te verwijderen. Per ingrediënt geeft hij/zij dan aan hoeveel en in welke eenheid deze hoeveelheid is. Ook geeft hij/zij aan of het een alcoholisch ingrediënt is en hoe sterk het is. Dit kunnen wij later gebruiken om de drankjes te sorteren op sterkte.
 
 ## Detail-/instructiepagina
