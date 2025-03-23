@@ -615,7 +615,8 @@ Zoals vorige week benoemt, willen wij het cocktail schema aanpassen zodat hij be
 
 <img width="196" alt="Screenshot 2025-03-23 at 15 42 59" src="https://github.com/user-attachments/assets/fc805ee5-56dd-423b-952b-d3ed875690d2" />
 
-Nu hij beter overeenkomt met de data van de 
+De tags die wij nu gebruiken komen meer overeen met de API, dit zorgt ervoor dat we de data van user cocktails ook op dezelfde manier kunnen displayen als de data van de API cocktails. Voor dit updated schema hebben wij ook een updated upload formulier nodig. Hier kan de gebruiker de naam, foto, instructies etc. toevoegen en bij het ingrediënten deel kan hij/zij op een knop klikken om een ingredient toe te voegen of te verwijderen. Per ingredient geeft hij/zij dan aan hoeveel en in welke unit deze hoeveelheid is. Ook geeft hij/zij aan of het een alchoholisch ingredient is en de sterkte hiervan. Dit kunnen wij later gebruiken om de drankjes te sorteren op sterkte.
+
 ## detail/instructie pagina
 De gebruiker wilt natuurlijk de instructies van de cocktail zien om de cocktail te bereiden. Daarvoor moet het natuurlijk wel de goeie cocktail tonen op onze instructies.ejs file. Deze instructie pagina heeft voor nu alleen nog de naam, foto, ingrediënten en instructies. Later willen wij ook een knop dat je hem kan opslaan toevoegen, share optie toevoegen en een optie om hem te beoordelen. 
 
