@@ -581,13 +581,6 @@ Wat betreft het begin van het programmeerproces vroegen we hoe we het beste kond
 5-Top rated cocktails.
 
 # Week 5
-## Verdeling features
-
-
-**Alyaman** - Login en registratie
-**Mariska** - Zoek functie
-**Aya** - Sharing
-**Rens** - Templates
 
 ## Definitieve styling
 We hebben nog gevraagd aan onze doelgroep of zij de kleuren die wij kiezen passen bij de site die we willen bouwen. Daar kregen we te horen dat de kleuren wel erbij passen, maar ze vinden het belangrijk dat de app niet overdreven kleurrijk is. Daarom hebben wij besloten om de app wel een minimalistische feel te geven: alleen elementen zoals buttons, nav bar etc. zullen een van de kleuren hebben. De achtergrond zal waarschijnlijk wit zijn. 
@@ -615,3 +608,21 @@ We hebben hiervoor een schema aangemaakt voor de 'userCocktail' deze kunnen we m
 Maar wij weten nog niet zeker of de tags goed zijn momenteel, vooral bij ingrediënten en measurements, want bij de data in onze API wordt elk ingredient en de measurement in een aparte tag gezet en wij weten niet zeker hoe wij dit het beste gaan na bootsen in ons eigen schema. 
 
 Vervolgens, als de gebruiker een cocktail heeft ingevuld, wordt deze gedisplayed op een aparte pagina met alle gebruikerscocktails. Eerst wilden we niet per se dat hier een aparte pagina voor zou werden aangemaakt. Maar we willen graag feedback hier op ontvangen, om te kijken wat andere mensen fijn zouden vinden.
+
+# Week 6
+## Verbetering uploaden van cocktails
+Zoals vorige week benoemt, willen wij het cocktail schema aanpassen zodat hij beter aansluit op de data van de API. Dit hebben wij ervan gemaakt: 
+
+<img width="196" alt="Screenshot 2025-03-23 at 15 42 59" src="https://github.com/user-attachments/assets/fc805ee5-56dd-423b-952b-d3ed875690d2" />
+
+Nu hij beter overeenkomt met de data van de 
+## detail/instructie pagina
+De gebruiker wilt natuurlijk de instructies van de cocktail zien om de cocktail te bereiden. Daarvoor moet het natuurlijk wel de goeie cocktail tonen op onze instructies.ejs file. Deze instructie pagina heeft voor nu alleen nog de naam, foto, ingrediënten en instructies. Later willen wij ook een knop dat je hem kan opslaan toevoegen, share optie toevoegen en een optie om hem te beoordelen. 
+
+Ook willen wij dat de gebruiker instructies OF ingrediënten kan zien, dus niet tegelijk. De gebruiker zal hiervoor een knop hebben om over te schakelen. Dit willen wij omdat wij het zo overzichtelijk mogelijk willen hebben voor de gebruiker om het recept te volgen. Momenteel lopen wij alleen tegen een probleem aan waardoor de javascript niet correct linkt met de pagina en wij daarom kunnen wij dit nog niet maken.
+
+## Random cocktail generator
+Uit onze interviews aan het begin van het project kwamen wij er achter dat er behoefte was aan een optie om een cocktail te laten gekozen worden. Daarom hadden wij in onze hi-fi schermen een random cocktail knop verwerkt. Zo kon de gebruiker, wanneer ze geen idee hebben wat ze willen maken, een random cocktail krijgen om te maken. 
+
+Daarna was het een kwestie van deze in de site te programmeren. Wanneer een gebruiker op de knop klikt, worden zij gestuurd naar /random. In deze route zit een functie, die een 10% kans geeft om een user cocktail te laten zien en anders een API cocktail. Dit hebben wij zo gedaan omdat er veel meer API cocktails zijn in vergelijking met user cocktails en zo krijgt de gebruiker niet alleen maar dezelfde. Deze renderd vervolgens de instructie pagina met deze random cocktail.
+
