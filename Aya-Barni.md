@@ -84,3 +84,20 @@ Ik heb al een afbeelding van hoe de homepagina er nu uitziet.
 -Als de server draait, controleer dan of de grootte of vorm van de knop Recept toevoegen geschikt is of moet worden aangepast.
 -Het is goed om de kleuren en hun consistentie te heroverwegen, vooral met betrekking tot de pictogrammen en de kleur van de navigatiebalk.
 -Ik heb de root gebruikt, dus het is een goed idee om deze te hergebruiken voor alle elementen, zodat wanneer ik ze wil veranderen, dit voor allemaal geldt.
+
+# week 6
+Ik was op zoek naar oplossingen voor de navigatiebalk. 
+Ik heb ervoor gekozen om een transparante achtergrond te maken voor de actieve pagina. Op die manier krijg ik een gebogen achtergrond. Ik heb achtergronf-img toegevoegd voor elke li. Met Border Radius van 50% kreeg ik ook een holle en transparante achtergrond. Maar het uiteindelijke uiterlijk was niet bevredigend genoeg.
+![Schermafbeelding 2025-03-18 132206](https://github.com/user-attachments/assets/73e19dfd-554d-4dda-8a4d-81515ace8a28)
+
+
+
+Daarna heb ik het idee van een gebogen achtergrond voor elke Li opgegeven. In plaats daarvan krijgt elke actieve pagina een achtergrond en een verandering in hoogte door transform op de y.
+![Schermafbeelding 2025-03-23 235811](https://github.com/user-attachments/assets/fd960013-146e-44fe-be2b-7245dc9d5929)
+
+Om ervoor te zorgen dat de actieve pagina in de navigatiebalk een achtergrond krijgt, heb ik de volgende voorwaarde toegevoegd aan header.ejs :
+![image](https://github.com/user-attachments/assets/9d0e95fb-a203-4315-a127-93ff4154a89e)
+
+![image](https://github.com/user-attachments/assets/21a696ed-58f1-419f-b093-90c8164c5077)
+
+
