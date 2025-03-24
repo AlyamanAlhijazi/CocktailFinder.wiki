@@ -293,3 +293,9 @@ Tijdens de ontwikkeling van deze functionaliteit heb ik strategische hulp gevraa
 1. Wachtwoord vergeten feature.
 2. Reviews.
 
+# Week 6
+in deze week heb ik mij gericht op het verbeteren en uitbreiden van de functionaliteiten in onze app. dit omvat het werkend krijgen van de uitlogfunctionaliteit, het implementeren van flashberichten ipv json berichten voor gebruikersfeedback, en het uitbreiden van de database met een reviewsysteem. Daarnaast heb ik een functie gemaakt voor het omrekenen van eenheden en het berekenen van de sterkte van de cocktail.
+
+### Functionaliteiten die ik heb ontwikkeld:
+* Uitloggen: hierbij heb ik flash berichten geïmplementeerd, eerder werkte dit niet omdat ik de response stuurde als json data in de backend.
+* review functionaliteit: hiervoor heb ik een review model aangemaakt en die model geïmplementeerd in de cocktail model die ik heb aangepast, daarnaast heb ik een functie ontwikkeld voor het omreken van de eenheden naar ml en een functie voor het berekenen van alcohol sterkte en percentage. vervolegens heb ik een POST request gemaakt voor het wijzigen van de cocktail informatie.
