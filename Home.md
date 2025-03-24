@@ -631,28 +631,6 @@ Uit onze interviews aan het begin van het project kwamen we erachter dat er beho
 
 Daarna was het een kwestie van deze functionaliteit in de site programmeren. Wanneer een gebruiker op de knop klikt, wordt hij/zij doorgestuurd naar /random. In deze route zit een functie die een 10% kans geeft om een user cocktail te tonen; anders wordt een API-cocktail gekozen. Dit hebben we zo gedaan omdat er veel meer API-cocktails zijn in vergelijking met user cocktails. Zo krijgt de gebruiker niet steeds dezelfde cocktails te zien. Vervolgens wordt de instructiepagina met deze random cocktail gerenderd.
 
-#week 7
-## Logo
-Deze week heb ik mij nog even gefocused op het maken van een logo, omdat wij een soort summer vibe willen hebben in de site, wil ik ook dat het logo daarbij matched. Ik heb op adobe fonts gezocht op bepaalde keywords zoals: summer, cocktail, beach etc. Ik kwam daar uit op 3 fonts; Summerfling, long underwear, en BD caramel. Heb de keuze gemaakt om summerfling te gebruiken, omdat deze kwam met een versie waar de letters 'gesplit' zijn als het ware. Dit zorgt voor meer mogelijkheden voor design.
 
-Voor de naam hebben wij gesetteld op Mix and Match. Dit is een woordspeling over het mixen van cocktails en natuurlijk het matching element van de website
-
-Ik heb eerst met de lettering gespeeld, en hoe ik ze zou kunnen positioneren. Het idee was om dan een cocktail voor/achter de text te zetten. Ik kwam uit op deze opties voor positionering:
-
-<img width="226" alt="Screenshot 2025-03-24 at 15 40 16" src="https://github.com/user-attachments/assets/9bbe53a5-0bf4-4c59-b3e6-e0a1a7316a1c" />
-
-Ook zat ik nog te twijfelen over of ik de letters meer kleur wilde geven, of zwart toe te voegen voor betere leesbaarheid.
-Dit is dan hoe de het eruit zou zien met een cocktail in het midden:
-
-<img width="138" alt="Screenshot 2025-03-24 at 15 42 13" src="https://github.com/user-attachments/assets/d1af9af3-d5ec-486b-b310-43d9d27325b9" />
-
-Ik heb feedback gevraagd op mijn iteraties, hieruit leerde ik dat de letters met zwart beter zijn, en dat de tekst het meest leesbaar is al lees je van boven naar beneden, dus als het gewoon opgestapeld is.
-Vervolgens ging ik werken aan de definitieve versie. Ik wilde wel een 'summer' cocktail in ons logo hebben dus haalde inspiratie uit deze fotos
-
-<img width="185" alt="Screenshot 2025-03-24 at 15 53 04" src="https://github.com/user-attachments/assets/74c3234b-62ae-44a4-8bef-84f34d6303d1" />
-
-Daardoor kwam ik uit op dit logo:
-<img width="272" alt="Screenshot 2025-03-24 at 15 53 26" src="https://github.com/user-attachments/assets/9c735657-7231-4b3a-b34c-e7d053adf52b" />
-Had nog wat iteraties gemaakt op basis van kleur, eerst was de outline van het glas namelijk zwart, had het gevraagd aan mijn groepje; zij vonden dat het nicer was als je het glas niet kon zien, maar wel de illusie gaf dat het glas er was
 
 
