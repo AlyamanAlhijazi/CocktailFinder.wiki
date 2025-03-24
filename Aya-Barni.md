@@ -100,4 +100,6 @@ Om ervoor te zorgen dat de actieve pagina in de navigatiebalk een achtergrond kr
 
 ![image](https://github.com/user-attachments/assets/21a696ed-58f1-419f-b093-90c8164c5077)
 
+Profile pagina:
+![image](https://github.com/user-attachments/assets/927b72a4-ab2a-41de-b121-67b85cb5ae08)
 
