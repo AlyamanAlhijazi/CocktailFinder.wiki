@@ -171,6 +171,8 @@ wanneer ik allergisch ben voor een ingrediënt,
 wil ik geen recommendations met dat ingrediënt er in,  
 zodat ik niet doodga.
 
+
+
 # Week 4
 ## Lo-fi schermen eerste varianten
 Wij zijn begonnen door allemaal individueel onze eigen Lo-fi schermen te maken, zodat we later al deze ideeën samen kunnen voegen. Omdat we denken dat de gebruiker de site grotendeels op hun telefoon zou gebruiken, aangezien ze waarschijnlijk in de keuken staan en niet de tijd hebben om heen en weer naar een computer te lopen, gaan we onze schermen en site optimaliseren voor telefonisch gebruik. 
@@ -630,7 +632,38 @@ Daarnaast willen wij dat de gebruiker óf de instructies óf de ingrediënten ka
 Uit onze interviews aan het begin van het project kwamen we erachter dat er behoefte was aan een optie om een cocktail te laten kiezen. Daarom hadden wij in onze hi-fi schermen een "random cocktail"-knop verwerkt. Zo kan de gebruiker, wanneer hij/zij geen idee heeft wat te maken, een willekeurige cocktail krijgen.
 
 Daarna was het een kwestie van deze functionaliteit in de site programmeren. Wanneer een gebruiker op de knop klikt, wordt hij/zij doorgestuurd naar /random. In deze route zit een functie die een 10% kans geeft om een user cocktail te tonen; anders wordt een API-cocktail gekozen. Dit hebben we zo gedaan omdat er veel meer API-cocktails zijn in vergelijking met user cocktails. Zo krijgt de gebruiker niet steeds dezelfde cocktails te zien. Vervolgens wordt de instructiepagina met deze random cocktail gerenderd.
+# Week 7
+## Testplan
+Wij willen onze huidige features, die wij kunnen testen, testen bij mede-leerlingen uit de klas. De meest prominente features die wij willen testen is het uploaden van recepten en het achterlaten van een review.
+
+Wij zijn hiervoor van plan om 2 jobstories voor te lezen en voor de rest geen context te geven, zo kunnen we zien hoe een gebruiker dit denkt te moeten doen en of dit process soepel verloopt.
+
+### Gekozen jobstorsies
+
+Wanneer ik een lekkere cocktail heb gemaakt 
+wil ik dat ik deze kan delen
+Zodat andere mensen mijn lekkere cocktail ook kunnen 
 
 
+Wanneer ik een cocktail heb gemaakt 
+Wil ik een review achter kunnen laten
+zodat ik andere mensen kan afraden of aanraden om deze te maken
+
+### Wat wij verwachten dat gaat gebeuren
+1. Gebruiker logt in op de app.
+2. Gebruiker navigeert naar de pagina voor het uploaden van recepten.
+3. Gebruiker vult de velden in (naam van het recept, ingrediëntenlijst, bereidingsinstructies).
+4. Gebruiker kiest een afbeelding van het recept om te uploaden.
+5. Gebruiker klikt op de knop "Uploaden".
+6. Systeem geeft een bevestiging van succesvolle upload of toont een foutmelding (indien niet correct ingevuld).
+7. Gebruiker navigeert naar de receptpagina om te verifiëren of het recept correct is toegevoegd.
+
+1. Gebruiker navigeert naar een receptpagina.
+2. Gebruiker vult een review in (tekst en score).
+3. Gebruiker klikt op de knop "Plaats review".
+4. Systeem bevestigt dat de review succesvol is geplaatst.
+5. Gebruiker navigeert naar de receptpagina om de review te bekijken.
+6. Verifiëren of de review correct wordt weergegeven.
 
 
+## Resultaten test
