@@ -666,4 +666,11 @@ zodat ik andere mensen kan afraden of aanraden om deze te maken
 6. Verifiëren of de review correct wordt weergegeven.
 
 
-## Resultaten test
+## Resultaten test met Mick
+### JOB Storie 1:
+* gebruiker is aan het uploaden..  hij vraagt zich af of dat alcohol percentage is !! 
+* het was onduidelijk 
+* het vorm en kleur van de remove en add ingrediënten knopjes 
+### JOB Storie 2: 
+* Het plaatsen van reviews gaat soepel.
+* Het is niet duidelijk of je op ingrediënten of instructies tab zit
