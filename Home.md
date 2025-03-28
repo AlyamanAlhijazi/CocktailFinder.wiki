@@ -678,7 +678,9 @@ zodat ik andere mensen kan afraden of aanraden om deze te maken
 
 ## to do
 
+* add to favourite feature (Alyaman)
 * matching functie gebaseerd op favorieten (Alyaman)
+* Gebruikersinfo ophalen (Alyaman)
 * reviews toevoegen API cocktails  (mariska)
 * laatste dingen aan filters fixen (mariska)
 * zoekfunctie (Aya)
