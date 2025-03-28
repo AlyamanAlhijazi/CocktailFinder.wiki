@@ -674,21 +674,3 @@ zodat ik andere mensen kan afraden of aanraden om deze te maken
 ### JOB Storie 2: 
 * Het plaatsen van reviews gaat soepel.
 * Het is niet duidelijk of je op ingrediënten of instructies tab zit
-
-
-## to do
-
-* add to favourite feature (Alyaman)
-* matching functie gebaseerd op favorieten (Alyaman)
-* Gebruikersinfo ophalen (Alyaman)
-* reviews toevoegen API cocktails  (mariska)
-* laatste dingen aan filters fixen (mariska)
-* zoekfunctie (Aya)
-* sorteren functie (Aya)
-* Algemene styling (Rens)
-* Geboorte datum weghalen van inschrijven en 18+ confirmation in plaats daarvan (Rens)
-* log uit knop terug zetten profiel
-
-
-# tijd over
-* naam en foto aanpassen profiel functie
