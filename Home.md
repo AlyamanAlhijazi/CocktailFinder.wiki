@@ -686,6 +686,7 @@ zodat ik andere mensen kan afraden of aanraden om deze te maken
 * zoekfunctie (Aya)
 * sorteren functie (Aya)
 * Algemene styling (Rens)
+* Geboorte datum weghalen van inschrijven en 18+ confirmation in plaats daarvan (Rens)
 * log uit knop terug zetten profiel
 
 
