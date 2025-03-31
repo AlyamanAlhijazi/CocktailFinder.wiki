@@ -296,6 +296,36 @@ Tijdens de ontwikkeling van deze functionaliteit heb ik strategische hulp gevraa
 # Week 6
 in deze week heb ik mij gericht op het verbeteren en uitbreiden van de functionaliteiten in onze app. dit omvat het werkend krijgen van de uitlogfunctionaliteit, het implementeren van flashberichten ipv json berichten voor gebruikersfeedback, en het uitbreiden van de database met een reviewsysteem. Daarnaast heb ik een functie gemaakt voor het omrekenen van eenheden en het berekenen van de sterkte van de cocktail.
 
-### Functionaliteiten die ik heb ontwikkeld:
-* Uitloggen: hierbij heb ik flash berichten geïmplementeerd, eerder werkte dit niet omdat ik de response stuurde als json data in de backend.
-* review functionaliteit: hiervoor heb ik een review model aangemaakt en die model geïmplementeerd in de cocktail model die ik heb aangepast, daarnaast heb ik een functie ontwikkeld voor het omreken van de eenheden naar ml en een functie voor het berekenen van alcohol sterkte en percentage. vervolegens heb ik een POST request gemaakt voor het wijzigen van de cocktail informatie.
+### **Functionaliteiten die ik heb ontwikkeld:**
+* **Uitloggen: **hierbij heb ik flash berichten geïmplementeerd, eerder werkte dit niet omdat ik de response stuurde als json data in de backend.
+* **review functionaliteit inclusief styling:** hiervoor heb ik een review model aangemaakt en die model geïmplementeerd in de cocktail model die ik heb aangepast, daarnaast heb ik een functie ontwikkeld voor het omreken van de eenheden naar ml en een functie voor het berekenen van alcohol sterkte en percentage. vervolegens heb ik een POST request gemaakt voor het wijzigen van de cocktail informatie.
+
+### **To do:**
+* Cocktails toevoegen aan favorietenCocktails toevoegen aan favorieten.
+* Aanbevelingen genereren op basis van opgeslagen cocktails in favorieten.
+
+# Week 7
+Deze week heb ik gewerkt aan het verder ontwikkelen van mijn prototype met een focus op cocktails toevoegen aan favorietenlijst en aanbevelingen genereren op basis van opgeslagen cocktails in favorieten.
+
+## **Toevoeging van favorietenfunctionaliteit**
+Om gebruikers in staat te stellen hun favoriete cocktails op te slaan, heb ik een POST-route geïmplementeerd waarmee cocktails aan een favorietenlijst kunnen worden toegevoegd. Hiervoor heb ik het gebruikersmodel aangepast door een extra veld toe te voegen voor favorieten. Aan de frontend heb ik een favoriet-knop toegevoegd waarmee gebruikers cocktails kunnen opslaan en verwijderen uit hun lijst.
+
+## **Aanbevelingen genereren**
+Om de gebruikerservaring te verbeteren, heb ik een aanbevelingsfunctie ontwikkeld die cocktails suggereert op basis van de favoriete drankjes van de gebruiker. Dit heb ik gerealiseerd met:
+1. Een GET-route om de favorieten op te halen.
+2. Een GET-route die op basis van de favorieten zoekt naar overeenkomende ingrediënten.
+3. Een aanpassing van de home-route, zodat aanbevelingen getoond worden.
+4. Een fallbackfunctie die random cocktails toont als de gebruiker nog geen favorieten heeft.
+
+## **Nieuwe inzichten en uitdagingen**
+Deze week heb ik me verdiept in MongoDB Aggregation en overwogen om node-cache te gebruiken om de prestaties te optimaliseren. Een belangrijke les die ik heb geleerd, is het belang van fallback-functies om ervoor te zorgen dat de applicatie altijd relevante content toont.
+Een uitdaging waar ik tegenaan liep, was dat de aanbevelingen aanvankelijk niet correct werden weergegeven. Dit kwam doordat ik .map() gebruikte, terwijl de ingrediënten in mijn favorieten-array een complexe datastructuur hadden. De oplossing hiervoor was het gebruik van .flatMap(), waardoor de gegevens correct verwerkt werden.
+
+## **To do**
+* de recommendations worden opgehaald en getoond op de homepagina maar zonder de image van de cocktails dus dat wil ik oplossen.
+* ik ga met Rens samen kijken naar waarom sommige flash berichten niet worden getoond.
+* ik ga de favorieten knop stylen.
+* ik ga onderzoek doen naar hoe wij de performance kunnen optimaliseren.
+* ik ga kijken naar welke moderatie mogelijk is voor de reviiews.
+
+
