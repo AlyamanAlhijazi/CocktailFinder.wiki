@@ -734,34 +734,43 @@ alle info die nodig is wordt opgehaald en als het een API cocktail is wordt die 
 
 de review staat nu in de database bij de cocktail en de gemiddelde rating van die cocktail is geupdate.
 
+### Gebruikersgegevens inladen
 Deze week hebben we er ook voor gezorgd dat gebruikersgegevens correct worden weergegeven op de profielpagina, zoals hun gebruikersnaam en zelfgemaakte cocktails. Om eigen gemaakte cocktails op de profielpagina te laten zien, hebben we in de /profile route een variabele toegevoegd die alle cocktails ophaalt die door de ingelogde gebruiker zijn gemaakt:
 
 <img width="583" alt="Screenshot 2025-03-31 at 11 34 14" src="https://github.com/user-attachments/assets/4570ca44-3db7-4ec5-922b-44efebda2011" />
 
 Deze kan dan vervolgens gerenderd worden op de EJS-pagina. We willen uiteindelijk ook dat gebruikers hun profiel kunnen aanpassen, inclusief hun gebruikersnaam, e-mail en profielfoto. Dit moet nog verder worden uitgewerkt.
 
+### Laatste puntjes op styling
 Verder hebben we veel gewerkt aan de algemene styling van de site. reviews gestyled, een logo ontworpen, en de styling gedaan voor inloggen, registreren, detailpagina’s en het filter. Deze allemaal aan de hand van ons stijlblad en tijdens het ontwerpen vonden wij het belangrijk om de stijging zo minimalistisch mogelijk te maken. Alleen buttons en elementen hebben echt een poppende kleur die het tropische gevoel overbrengen.
 
+### Filterstyling
 Bij het filter hebben we ook wat JavaScript toegevoegd, zodat het een knop is waar de gebruiker op kan klikken en die vervolgens over de resultaten heen komt te staan. De JavaScript hiervoor werkt op dezelfde manier als een hamburger menu: wanneer je op de knop klikt, wordt er een class toegevoegd waardoor het filter in beeld komt.
 
+### Update layout uploaden
 Uit tests met klasgenoten kregen we feedback dat het uploaden van een cocktail niet helemaal duidelijk was. Ze wisten niet precies wat ze waar moesten invullen en wat welke knop deed. Dit zorgde voor veel verwarring. Daarom hebben we de layout van de invoervelden aangepast, zodat het nu logischer aanvoelt qua plaatsing. Dit willen we nog een keer testen om te kijken of het beter werkt. Ook hebben we de "remove ingredient" knop aangepast naar een kruisje naast het desbetreffende ingrediënt. We hebben hier een stukje JavaScript voor gemaakt dat de dichtstbijzijnde .ingredient-row class verwijdert, zodat altijd het juiste ingrediënt verdwijnt en niet zomaar de laatste.
 
+### Flash messages
 Daarnaast hebben we geprobeerd flash messages in te stellen, maar dat werkt nog niet helemaal. We willen dat gebruikers een melding krijgen als ze een fout maken bij het inloggen of registreren. Het is ons wel gelukt om een melding te krijgen als een gebruiker een feature wil gebruiken waarvoor hij/zij ingelogd moet zijn. Dit hebben we gedaan door een isAuthenticated functie te maken:
 
 <img width="534" alt="Screenshot 2025-03-31 at 11 49 19" src="https://github.com/user-attachments/assets/13054584-3700-4931-9508-baa1c95af692" />
 
 Deze checkt of de gebruiker is ingelogd en redirect hem/haar naar de loginpagina als dat niet zo is. We hebben isAuthenticated toegevoegd aan bepaalde app.get en app.post routes. Maar het lukt nog niet om een foutmelding te laten zien als een wachtwoord of login niet klopt. De fout wordt wel gelogd in de terminal, maar verschijnt niet op de pagina zelf.
 ## Week 8
+### Top cocktail update
 Deze week hebben we vooral gefocust op het verbeteren van bestaande functies. Mariska heeft ervoor gezorgd dat API-cocktails nu ook gereviewd kunnen worden, dus hebben we de "top cocktails" functie aangepast zodat deze ook API-cocktails bevat. Dit doen we door eerst de top 5 uit de API te halen en daarna de top 5 uit de database met door gebruikers geüploade cocktails. Vervolgens combineren we deze twee lijsten, sorteren ze op rating en slicen ze terug naar een lijst van 5 cocktails die worden weergegeven:
 
 const combinedTopCocktails = [...dbTopCocktails, ...apiTopCocktails]
   .sort((a, b) => b.averageRating - a.averageRating)
   .slice(0, 5);
 
+### Bug fixing
 Daarnaast hebben we een bug gefixt bij het raten van cocktails: de sterren stonden in omgekeerde volgorde, waarbij de eerste ster een 5 was en de vijfde ster een 1. Eerst probeerden we dit op te lossen door de volgorde van de buttons in de EJS file aan te passen, maar dat zorgde voor problemen in de CSS. Uiteindelijk hebben we het gefixt door direction: rtl; toe te voegen, wat de richting van de HTML omdraait en het probleem oploste.
 
-Verder hebben we de styling van de favorieten aangepast. Het heeft nu een strakkere look en togglet correct wanneer een cocktail wordt opgeslagen. We hebben ook een check toegevoegd bij het laden van de route: als de gebruiker is ingelogd, wordt er gecontroleerd of de cocktail als favoriet is opgeslagen. Als dat zo is, wordt de juiste class toegevoegd zodat het hartje gevuld blijft.
+### Favorite button
+Verder hebben we de styling van de favorietenknop aangepast. Het heeft nu een strakkere look en togglet correct wanneer een cocktail wordt opgeslagen. We hebben ook een check toegevoegd bij het laden van de route: als de gebruiker is ingelogd, wordt er gecontroleerd of de cocktail als favoriet is opgeslagen. Als dat zo is, wordt de juiste class toegevoegd zodat het hartje gevuld blijft.
 
+### Linters
 Tot slot hebben we met linters geprobeerd de CSS schoner te maken. Bijna alle errors zijn opgelost, behalve die over camelCasing etc., omdat we geen tijd meer hadden om al deze namen consistent te maken. We hebben ook Prettier geïnstalleerd en toegepast op de CSS om de code netter te maken
 
 
