@@ -45,23 +45,6 @@ het was vrij vervelend om met deze api te werken omdat de opties ermee heel bepe
 # week 7
 ik heb in week 7 vooral gewerkt aan het toevoegen van reviews aan de API cocktails
 
-nadat we op de gebruikers cocktails reviews toe konden voegen wouden we dat dat ook kon voor de API cocktails om deze reviews op te kunnen slaan moet de API cocktail in de database gezet worden. daarom hebben we een nieuw schema gemaakt waar deze in opgeslagen kunnen worden
-
-Screenshot 2025-04-03 at 15 51 00
-en we hebben een functie om de API cocktail op te slaan in de database als je het id van de cocktail meegeeft
-
-Screenshot 2025-04-03 at 15 53 45
-dan om te checken of deze functie uitgevoert moet worden wanneer eer een review achtergelaten wordt hebben we aan bij form om n review achter te laten een if statement gezet die de action aanpast gebaseert op of de cocktail uit de API of database komt
-
-Screenshot 2025-04-03 at 15 52 30
-we hebben dan in de server de review app. post opgedeeld in 2e en een aparte functie gemaakt voor de review opslaan.
-
-Screenshot 2025-04-03 at 15 51 55
-alle info die nodig is wordt opgehaald en als het een API cocktail is wordt die eerst opgeslagen in de database. daarna wordt de review functie uitgevoert
-
-Screenshot 2025-04-03 at 15 51 46
-de review staat nu in de database bij de cocktail en de gemiddelde rating van die cocktail is geupdate.
-
 
 # week 8
 ik heb in week 8 vooral gewerkt aan de functie om API cocktails in je favoriten te kunnen zetten.
