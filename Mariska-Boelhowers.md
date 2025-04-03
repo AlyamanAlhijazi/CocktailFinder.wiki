@@ -44,7 +44,29 @@ het was vrij vervelend om met deze api te werken omdat de opties ermee heel bepe
 
 # week 7
 ik heb in week 7 vooral gewerkt aan het toevoegen van reviews aan de API cocktails
+nadat we op de gebruikers cocktails reviews toe konden voegen wouden we dat dat ook kon voor de API cocktails
+om deze reviews op te kunnen slaan moet de API cocktail in de database gezet worden.
+daarom hebben we een nieuw schema gemaakt waar deze in opgeslagen kunnen worden
 
+<img width="522" alt="Screenshot 2025-04-03 at 15 51 00" src="https://github.com/user-attachments/assets/b968f422-b5c8-4cbf-8b17-6118e4ad2524" />
+
+en we hebben een functie om de API cocktail op te slaan in de database als je het id van de cocktail meegeeft
+
+<img width="500" alt="Screenshot 2025-04-03 at 15 53 45" src="https://github.com/user-attachments/assets/cf11842c-b0d0-4fea-935c-69933e32d702" />
+
+dan om te checken of deze functie uitgevoert moet worden wanneer eer een review achtergelaten wordt hebben we aan bij form om n review achter te laten een if statement gezet die de action aanpast gebaseert op of de cocktail uit de API of database komt
+
+<img width="523" alt="Screenshot 2025-04-03 at 15 52 30" src="https://github.com/user-attachments/assets/3ce1ae4e-847a-4854-b612-471c6ca0bc83" />
+
+we hebben dan in de server de review app. post opgedeeld in 2e en een aparte functie gemaakt voor de review opslaan.
+
+<img width="820" alt="Screenshot 2025-04-03 at 15 51 55" src="https://github.com/user-attachments/assets/48a74da9-3e1d-4427-8aba-cce7d08b7f5e" />
+
+alle info die nodig is wordt opgehaald en als het een API cocktail is wordt die eerst opgeslagen in de database. daarna wordt de review functie uitgevoert
+
+<img width="553" alt="Screenshot 2025-04-03 at 15 51 46" src="https://github.com/user-attachments/assets/2645eaa0-f29b-4ca5-97c8-31c3dfd0071d" />
+
+de review staat nu in de database bij de cocktail en de gemiddelde rating van die cocktail is geupdate.
 
 # week 8
 ik heb in week 8 vooral gewerkt aan de functie om API cocktails in je favoriten te kunnen zetten.
