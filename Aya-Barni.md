@@ -142,3 +142,9 @@ Ik heb geprobeerd de naam door te geven, maar dat werkte niet en het bleef een l
 Omdat er geen waarde werd teruggegeven, ik wiest niet hoe ik verder moest gaan en kon ik bijvoorbeeld niet elke cocktail de juiste beoordeling geven.
 Als gevolg daarvan kon ik het niet toevoegen aan de lijst en het gebruiken in script voor sortering.
 
+## **Profile stylen aanpassen**
+Na dat de baceknd deel van de profile pagina(opslagen resepten in twee lijsten: geuploden resepten en favoriten) heb meer aan de style gewerkt.
+![Schermafbeelding 2025-04-01 030748](https://github.com/user-attachments/assets/8ad3d717-e8f4-491f-9426-a4ec7cdcd2df). 
+en na paar dingen die aangepast worden:
+![Schermafbeelding 2025-04-02 171631](https://github.com/user-attachments/assets/13adb772-6b40-464a-9925-8043dbe1f46d)
+
