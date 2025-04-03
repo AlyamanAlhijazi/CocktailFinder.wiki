@@ -312,10 +312,8 @@ Om gebruikers in staat te stellen hun favoriete cocktails op te slaan, heb ik ee
 
 ## **Aanbevelingen genereren**
 Om de gebruikerservaring te verbeteren, heb ik een aanbevelingsfunctie ontwikkeld die cocktails suggereert op basis van de favoriete drankjes van de gebruiker. Dit heb ik gerealiseerd met:
-1. Een GET-route om de favorieten op te halen.
-2. Een GET-route die op basis van de favorieten zoekt naar overeenkomende ingrediënten.
-3. Een aanpassing van de home-route, zodat aanbevelingen getoond worden.
-4. Een fallbackfunctie die random cocktails toont als de gebruiker nog geen favorieten heeft.
+1. Een async functie om de favorieten op te halen en de ingrediënten daarvan te vergelijken met de rest van de user cocktails.
+2. Een aanpassing van de home-route, zodat aanbevelingen getoond worden.
 
 ## **Nieuwe inzichten en uitdagingen**
 Deze week heb ik me verdiept in MongoDB Aggregation en overwogen om node-cache te gebruiken om de prestaties te optimaliseren. Een belangrijke les die ik heb geleerd, is het belang van fallback-functies om ervoor te zorgen dat de applicatie altijd relevante content toont.
@@ -328,4 +326,28 @@ Een uitdaging waar ik tegenaan liep, was dat de aanbevelingen aanvankelijk niet 
 * ik ga onderzoek doen naar hoe wij de performance kunnen optimaliseren.
 * ik ga kijken naar welke moderatie mogelijk is voor de reviiews.
 
+# Week 8
+Deze week heb ik gewerkt aan het ophalen van de api cocktails en opslaan in ons database (ik heb een functie gemaakt en Mariska heeft dit verder opgepakt), daarnaast heb ik mijn recommandatie route en de home pagina route aangepast zodat de gebruiker ook recommendations krijgt vanuit de Api cocktails. Mijn focus lag vooral aan de schoonheid aspect van ons code en het oplossen van problemen met andere features zoals de flashbericht en het tonen van de cocktails afbeelldingen bij recommandaties section.
 
+## MongoDB Aggregation:
+1. In mijn implementatie heb ik $match gebruikt om cocktails te filteren op basis van naam en ingrediënten.
+* 'ingredients.name': { $in: favoriteIngredients }, om naar cocktails te zoeken met favorieten ingrediënten.
+*  _id: { $nin: favorites.map((fav) => fav._id) },    om de favorieten cocktails uit te filteren.
+2. $addFields: voegt een nieuw veld matchCount toe dat berekent hoeveel ingrediënten overeenkomen met de favorieten.
+* $setIntersection vergelijkt de cocktail-ingrediënten met de favoriete ingrediënten en geeft het aantal overeenkomsten terug.
+3. $sort: sorteert de cocktails op basis van het aantal overeenkomende ingrediënten (hoogste eerst). 
+4. $limit: Beperkt de resultaten tot maximaal aantal cocktails om performance te verbeteren.
+
+**Waarom deze aanpak?**
+*  Efficiëntie: De database voert de filtering en sortering uit, waardoor minder logica nodig is in de backend.
+
+## Node.js Caching
+Een belangrijke optimalisatie die ik heb overwogen, maar nog niet heb geïmplementeerd, is caching met Node.js
+**Waarom caching?**
+Elke keer dat een gebruiker een zoekopdracht uitvoert, wordt een verzoek naar de database gestuurd. Dit kan de server belasten bij veel gebruikers.
+het zou voor ons veel voordelen opleveren, zoals:
+* het verbeteren van de performance door minder database verzoeken.
+* sneller laadtijden bij herhaaldelijke zoekopdrachten.
+
+**Waarom niet geïmplementeerd?**
+wij hebben de afbeeldingen gecomprissed en gebruik gemaakt van mongoDb aggregations waardoor de laadtijd is verminderd, en aangezien de korte tijd en dat de app niet daadwerkelijk gebruikt zou worden hebben wij het minder prioriteit gegeven.
