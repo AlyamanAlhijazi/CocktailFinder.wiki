@@ -139,7 +139,7 @@ De einde resultaat in kleine schermen:
 ![image](https://github.com/user-attachments/assets/d94cd502-4e31-4b85-9fc4-5ab80c1ab041)
 We wilden ervoor zorgen dat naast de alfabetische sortering ook op rating worden ingedeeld, maar omdat database (arrya drinks) geen rating heeft. Wij moeten zoeken met function cocktails.find() om de beoordeling te vinden.
 Ik heb geprobeerd de naam door te geven, maar dat werkte niet en het bleef een lege waarde teruggeven.
-Omdat er geen waarde werd teruggegeven, ik wiest niet hoe ik verder moest gaan en kon ik bijvoorbeeld niet elke cocktail de juiste beoordeling geven.
+Omdat er geen waarde werd teruggegeven, ik wist niet hoe ik verder moest gaan en kon ik bijvoorbeeld niet elke cocktail de juiste beoordeling geven.
 Als gevolg daarvan kon ik het niet toevoegen aan de lijst en het gebruiken in script voor sortering.
 
 ## **Profile stylen aanpassen**
@@ -148,3 +148,9 @@ Na dat de baceknd deel van de profile pagina(opslagen resepten in twee lijsten: 
 en na paar dingen die aangepast worden:
 ![Schermafbeelding 2025-04-02 171631](https://github.com/user-attachments/assets/13adb772-6b40-464a-9925-8043dbe1f46d)
 
+## **Instellingen/Profile**
+Op de profilepagina kan de gebruiker de registratiegegevens zoals naam en e-mailadres bewerken.
+![Schermafbeelding 2025-04-03 023554](https://github.com/user-attachments/assets/3996df96-8598-4677-b4bf-832508f67ac7)
+![Schermafbeelding 2025-04-03 001829](https://github.com/user-attachments/assets/7e9f95fe-c4c4-4d92-a2a7-9bd1ca289c76)
+![Schermafbeelding 2025-04-03 023353](https://github.com/user-attachments/assets/821125ce-15b2-4d7e-a38e-e456a11e9baa)
+Op de profielpagina kan de gebruiker de registratiegegevens, zoals naam en e-mailadres, bewerken. We konden de naam en het e-mailadres wijzigen. Toen we echter een foto van de gebruiker wilden toevoegen, werkte dit niet en zelfs als de foto was geselecteerd, verscheen de naam niet in de Terminal. Toen ik Chatter raadpleegde om uit te zoeken waarom, stond er dat de afbeeldingssleutels vóór de MULter moesten worden doorgegeven, dus ik definieerde het na de MULter, maar het werkte niet. Na vele mislukte pogingen, heb ik het uploaden van een afbeelding voor de gebruiker verwijderd en de huidige afbeelding als stakholder behouden
