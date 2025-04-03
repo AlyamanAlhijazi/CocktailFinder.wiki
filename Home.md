@@ -632,11 +632,38 @@ Daarnaast willen wij dat de gebruiker óf de instructies óf de ingrediënten ka
 Uit onze interviews aan het begin van het project kwamen we erachter dat er behoefte was aan een optie om een cocktail te laten kiezen. Daarom hadden wij in onze hi-fi schermen een "random cocktail"-knop verwerkt. Zo kan de gebruiker, wanneer hij/zij geen idee heeft wat te maken, een willekeurige cocktail krijgen.
 
 Daarna was het een kwestie van deze functionaliteit in de site programmeren. Wanneer een gebruiker op de knop klikt, wordt hij/zij doorgestuurd naar /random. In deze route zit een functie die een 10% kans geeft om een user cocktail te tonen; anders wordt een API-cocktail gekozen. Dit hebben we zo gedaan omdat er veel meer API-cocktails zijn in vergelijking met user cocktails. Zo krijgt de gebruiker niet steeds dezelfde cocktails te zien. Vervolgens wordt de instructiepagina met deze random cocktail gerenderd.
+
+## Filteren en ophalen api cocktails
+de filters werken als volgt:
+eerst roep je de functie filteren aan en wordt fetchLetter aangeroepen
+<img width="342" alt="Screenshot 2025-04-03 at 15 58 55" src="https://github.com/user-attachments/assets/04279690-8c8a-46f1-a471-adae408103e6" />
+
+in de functie fetchLetter word voor elke letter in het alphabet een lijst met cocktails opgevraagt uit de API en dit wordt gecombineerd tot 1 lijst
+(het moet per letter omdat ik niet alles in 1 keer op kan vragen en het kan niet via een filter opgevraagt worden uit de API omdat ik dan per cocktail alleen het id, de naam en de foto krijg, en niet alle info. eerst hadden we het wel via een filter maar dit is veranderd omdat we daardoor bij het verdere filteren elke cocktail moesten opzoeken met het id om alle info over die cocktail te krijgen.) 
+
+<img width="919" alt="Screenshot 2025-04-03 at 15 58 39" src="https://github.com/user-attachments/assets/48d86110-40c1-45f8-ab4b-3f94ce99eaf4" />
+
+vervolgens worden de filters toegepast en wordt daarmee de lijst met cocktails gefiltert.
+
+<img width="637" alt="Screenshot 2025-04-03 at 15 58 01" src="https://github.com/user-attachments/assets/f303b270-6fa1-4967-9eb0-d09cbf3922d9" />
+
+je krijgt nu een lijst met de gefilterde cocktails terug
+
+om de variabelen te bepalen waar de filters op gebaseert zijn hebben we een form in ejs gemaakt
+
+<img width="820" alt="Screenshot 2025-04-03 at 16 19 48" src="https://github.com/user-attachments/assets/a75e43af-0cc0-4eaf-8c20-04cf3cd776e4" />
+
+vervolgens gebruiken we de  javscript om de ingevulde waardes op te halen en de goede waardes mee te sturen wanneer het form ge-submit wordt. en dan kunnen we in de server deze waardes opslaan in de correcte variabelen
+
+<img width="371" alt="Screenshot 2025-04-03 at 15 58 19" src="https://github.com/user-attachments/assets/83f68d28-217e-474a-bff6-0c867237c95d" />
+
+
 # Week 7
 ## Testplan
 Wij willen onze huidige features, die wij kunnen testen, testen bij mede-leerlingen uit de klas. De meest prominente features die wij willen testen is het uploaden van recepten en het achterlaten van een review.
 
 Wij zijn hiervoor van plan om 2 jobstories voor te lezen en voor de rest geen context te geven, zo kunnen we zien hoe een gebruiker dit denkt te moeten doen en of dit process soepel verloopt.
+
 
 ### Gekozen jobstorsies
 
@@ -674,3 +701,33 @@ zodat ik andere mensen kan afraden of aanraden om deze te maken
 ### JOB Storie 2: 
 * Het plaatsen van reviews gaat soepel.
 * Het is niet duidelijk of je op ingrediënten of instructies tab zit
+
+## Reviews kunnen schrijven voor de API cocktails
+nadat we op de gebruikers cocktails reviews toe konden voegen wouden we dat dat ook kon voor de API cocktails
+om deze reviews op te kunnen slaan moet de API cocktail in de database gezet worden.
+daarom hebben we een nieuw schema gemaakt waar deze in opgeslagen kunnen worden
+
+<img width="522" alt="Screenshot 2025-04-03 at 15 51 00" src="https://github.com/user-attachments/assets/b968f422-b5c8-4cbf-8b17-6118e4ad2524" />
+
+en we hebben een functie om de API cocktail op te slaan in de database als je het id van de cocktail meegeeft
+
+<img width="500" alt="Screenshot 2025-04-03 at 15 53 45" src="https://github.com/user-attachments/assets/cf11842c-b0d0-4fea-935c-69933e32d702" />
+
+dan om te checken of deze functie uitgevoert moet worden wanneer eer een review achtergelaten wordt hebben we aan bij form om n review achter te laten een if statement gezet die de action aanpast gebaseert op of de cocktail uit de API of database komt
+
+<img width="523" alt="Screenshot 2025-04-03 at 15 52 30" src="https://github.com/user-attachments/assets/3ce1ae4e-847a-4854-b612-471c6ca0bc83" />
+
+we hebben dan in de server de review app. post opgedeeld in 2e en een aparte functie gemaakt voor de review opslaan.
+
+<img width="820" alt="Screenshot 2025-04-03 at 15 51 55" src="https://github.com/user-attachments/assets/48a74da9-3e1d-4427-8aba-cce7d08b7f5e" />
+
+alle info die nodig is wordt opgehaald en als het een API cocktail is wordt die eerst opgeslagen in de database. daarna wordt de review functie uitgevoert
+
+<img width="553" alt="Screenshot 2025-04-03 at 15 51 46" src="https://github.com/user-attachments/assets/2645eaa0-f29b-4ca5-97c8-31c3dfd0071d" />
+
+de review staat nu in de database bij de cocktail en de gemiddelde rating van die cocktail is geupdate.
+
+
+
+
+
