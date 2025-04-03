@@ -57,3 +57,24 @@ Daarnaast heb ik een "Surprise Me!" knop toegevoegd op de homepage. Deze kiest w
 ### vragen feedback
 -In welke mate uitleggen wat je heb gedaan wiki/persoonlijke wiki
 -Waarom linkt javascript niet met deze pagina
+
+## Week 7
+Deze week heb ik bij de profielpagina ervoor gezorgd dat gebruikersgegevens correct worden weergegeven, zoals hun gebruikersnaam en zelf gemaakte cocktails. Om eigen gemaakte cocktails op de profielpagina te laten zien, heb ik in de /profile route een variabele toegevoegd die alle cocktails ophaalt die door de ingelogde gebruiker zijn gemaakt:
+<img width="583" alt="Screenshot 2025-03-31 at 11 34 14" src="https://github.com/user-attachments/assets/4570ca44-3db7-4ec5-922b-44efebda2011" />. 
+
+Deze kan dan vervolgens gerendeerd worden op de ejs page. Wij willen eigenlijk ook dat ze hun profiel kunnen aanpassen, inclusief hun gebruikersnaam, e-mail en profielfoto. Dit moet nog verder worden uitgewerkt.
+
+Verder heb ik veel gewerkt aan de algemene styling van de site; ik heb een stijlblad gemaakt (te zien in gezamenlijke wiki), reviews gestyled, een logo gemaakt, styling voor inloggen en registreren, detail pagina's, en het filter.
+
+Bij het filter heb ik ook nog bepaalde javascript toegevoegd, zodat het een knop is waar de gebruiker op kan klikken en over de resultaten heen kan gaan. De javascript die ik heb toegepast hiervoor is vergelijkbaar met de code voor een hamburger menu, waar je een class toevoegt als je op de knop klikt, waardoor hij in beeld komt. 
+
+Uit de test met klasgenoten kregen wij te horen dat bij het uploaden van een cocktail het nog niet helemaal duidelijk was wat ze precies moesten invullen waar en wat welke knop precies deed. Er was best veel verwarring op dit gebied. Daarom heb ik de layout van de invul vlakken aangepast. Ik denk dat er nu meer logica inzit, qua placement van de tekst fields. Ik zou dit graag nog een keer testen om te kijken of dit werkt. Ook heb ik de remove ingredient knop aangepast naar een kruisje naast het desbetreffende ingredient. Ik heb javascript hierbij gemaakt die de dichtstbijzijnde class '.ingredient-row' weghaalt, hierdoor verwijdert hij het goeie ingredient en niet gewoon de laatste.
+
+Ook heb ik geprobeerd om de flash messages in te stellen, maar heb hier nogsteeds moeite mee. Wij willen dat wanneer een gebruiker een fout maakt bij het inloggen of registreren, dat hij een message krijgt die hem hierop wijst. Het is gelukt om een melding te krijgen wanneer een gebruiker een feature wilt gebruiken waarvoor hij of zij ingelogd moet zijn. Dit heb ik gedaan door een isAuthenticated function the maken. 
+<img width="534" alt="Screenshot 2025-03-31 at 11 49 19" src="https://github.com/user-attachments/assets/13054584-3700-4931-9508-baa1c95af692" />
+
+Deze checkt of de gebruiker is ingelogd en als dat niet zo is redirect hij de user naar de login page. isAuthenticated heb ik vervolgens toegevoegd aan bepaalde app.get en app.posts. Maar het lukt mij dus niet om de message te displayen als het wachtwoord of login gegevens verkeerd zijn, het wordt wel aangegeven in de terminal, maar het word gewoon niet getoond op de page zelf.
+
+### Feedback vragen
+-Hoe kan ik deze messages wel Laten werken
+-
