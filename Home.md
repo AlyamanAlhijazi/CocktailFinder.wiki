@@ -849,3 +849,23 @@ Op de profilepagina kan de gebruiker de registratiegegevens zoals naam en e-mail
 
 Op de profielpagina kan de gebruiker de registratiegegevens, zoals naam en e-mailadres, bewerken. We konden de naam en het e-mailadres wijzigen. Toen we echter een foto van de gebruiker wilden toevoegen, werkte dit niet en zelfs als de foto was geselecteerd, verscheen de naam niet in de Terminal. Toen ik Chatter raadpleegde om uit te zoeken waarom, stond er dat de afbeeldingssleutels vóór de MULter moesten worden doorgegeven, dus ik definieerde het na de MULter, maar het werkte niet. Na vele mislukte pogingen, heb ik het uploaden van een afbeelding voor de gebruiker verwijderd en de huidige afbeelding als stakholder behouden
 
+# Performance
+## MongoDB Aggregation:
+In ons implementatie voor de recommendations feature hebben wij:
+1.  $match gebruikt om cocktails te filteren op basis van naam en ingrediënten.
+* 'ingredients.name': { $in: favoriteIngredients }, om naar cocktails te zoeken met favorieten ingrediënten.
+* _id: { $nin: favorites.map((fav) => fav._id) }, om de favorieten cocktails uit te filteren.
+2. $addFields: voegt een nieuw veld matchCount toe dat berekent hoeveel ingrediënten overeenkomen met de favorieten.
+* $setIntersection vergelijkt de cocktail-ingrediënten met de favoriete ingrediënten en geeft het aantal overeenkomsten terug.
+3. $sort: sorteert de cocktails op basis van het aantal overeenkomende ingrediënten (hoogste eerst).
+4. $limit: Beperkt de resultaten tot maximaal aantal cocktails om performance te verbeteren.
+**Waarom deze aanpak?**
+Efficiëntie: De database voert de filtering en sortering uit, waardoor minder logica nodig is in de backend.
+## Node.js Caching
+Een belangrijke optimalisatie die ik heb overwogen, maar nog niet heb geïmplementeerd, is caching met Node.js 
+**Waarom caching?** 
+Elke keer dat een gebruiker een zoekopdracht uitvoert, wordt een verzoek naar de database gestuurd. Dit kan de server belasten bij veel gebruikers. het zou voor ons veel voordelen opleveren, zoals:
+1. het verbeteren van de performance door minder database verzoeken.
+2. sneller laadtijden bij herhaaldelijke zoekopdrachten.
+**Waarom niet geïmplementeerd?** 
+wij hebben de afbeeldingen gecomprissed en gebruik gemaakt van mongoDb aggregations waardoor de laadtijd is verminderd, en aangezien de korte tijd en dat de app niet daadwerkelijk gebruikt zou worden hebben wij het minder prioriteit gegeven.
