@@ -88,3 +88,5 @@ Deze week heb ik vooral gefocused op bepaalde bestaande functies die we hebben e
 Ook heb ik wat errors gefixt bij het raten, zo gingen de sterren in reverse order, de 1e ster was 5 en de 5e was 1. Heb eerst dit geprobeerd op te lossen door in de ejs file de order voor de buttons aan te passen, maar hierdoor ging er iets fout in de css. Uiteindelijk heb ik dit opgelost door direction: rtl toe te voegen. dit reversed de direction van de html en hierdoor bleek het te werken.
 
 Ook heb ik de styling van het favorieten aangepast; het heeft nu een cleanere look en toggled goed als je de cocktail wilt opslaan. Ook heb ik in het laden van de route een aanpassing gemaakt dat hij eerst kijkt of de gebruiker is ingelogd, als dit zo is kijkt hij of hij door de gebruiker gefavorite is, en als dit het geval is voegt hij de class toe zodat het hartje gevuld blijft als de cocktail opgeslagen is.
+
+Vervolgens heb ik nog met linters geprobeerd de css schoner the maken. Ik heb bijna elke error opgelost, behalve errors over camelCasing omdat wij geen tijd meer hadden om al deze benamingen consistent te maken. Ook heb ik prettier geïnstalleerd en deze toegepast op de css.
