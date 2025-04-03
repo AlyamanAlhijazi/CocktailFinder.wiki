@@ -79,7 +79,7 @@ Ik heb al een afbeelding van hoe de homepagina er nu uitziet.
 ![image](https://github.com/user-attachments/assets/55cfb4f8-8954-47f8-8789-69d9a21cea48)
 
 
-## **Na Feedback 17 maart**
+## **Na Feedback**
 -In het begin is het een goed idee om foto's te maken van elk stadium of elke ontwikkeling, zodat wanneer de presentatie wordt gemaakt, het duidelijker is voor het publiek.
 -Als de server draait, controleer dan of de grootte of vorm van de knop Recept toevoegen geschikt is of moet worden aangepast.
 -Het is goed om de kleuren en hun consistentie te heroverwegen, vooral met betrekking tot de pictogrammen en de kleur van de navigatiebalk.
@@ -104,4 +104,12 @@ Profile pagina:
 ![image](https://github.com/user-attachments/assets/927b72a4-ab2a-41de-b121-67b85cb5ae08)
 ![image](https://github.com/user-attachments/assets/3215b528-7a27-41dc-9e55-d14f30a3e566)
 ![image](https://github.com/user-attachments/assets/74311645-3bc3-46a9-8843-c43295e58d5f)
+## **Na Feedback**
+-Er is nog een keer besproken over de contrast van de navbar, het uitendelijk kleuren die de team meer heeft gestemt is de volgende:
+![image](https://github.com/user-attachments/assets/019d2d64-f219-4acd-9efb-2d9702e82bc9)
+-Ik had ook opmerkingen over de vorm van de ul buttons inde profile pagina, het was niet duielijk voor bijna iederen welke is de gedrukte knop:
+![426046231-fd960013-146e-44fe-be2b-7245dc9d5929](https://github.com/user-attachments/assets/e622b013-709c-40c1-b859-dda7dddd85c3)
 
+Zowzo het is niet de einde resultaat, dus het wordt hier nog een keer gekeken en aanpassen.
+
+# week 7
