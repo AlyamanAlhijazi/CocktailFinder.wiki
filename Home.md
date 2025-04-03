@@ -601,6 +601,13 @@ Pacifico heeft een handgeschreven, bijna tropische uitstraling, wat op het eerst
 ### Definitieve font
 Uiteindelijk hebben we besloten om het lettertype Nunito te gebruiken, Nunito heeft een ronde en zachte uitstraling, wat zorgt voor een toegankelijke en uitnodigende sfeer. Dit past goed bij de speelse en tropische uitstraling van onze site. Ook is het lettertype goed leesbaar, wat belangrijk is voor onze gebruiker als zij een recept willen volgen.
 
+### Definitief stijlblad
+Op basis van dit allemaal hebben we ook nog een definitief stijlblad gemaakt
+
+![Frame 1-3](https://github.com/user-attachments/assets/f41f69d5-cb75-47e0-ae45-db625bd13f5d)
+
+Hieruit kunnen we direct onze button styling etc halen. Het ziet er een beetje anders uit dan hoe wij onze eerste hi-fi schermen hebben gemaakt; wij hebben ervoor gekozen om een off-white kleur als achtergrond te nemen, en zoals eerder gezegd vooral de knoppen kleuren te geven met een gradient om het tropische gevoel te recreëren
+
 ## Uploaden van recepten
 We wilden natuurlijk de feature hebben dat gebruikers hun eigen recepten kunnen uploaden. Hierbij willen we dat de gebruiker een naam, een foto, de instructies, en de ingrediënten kunnen uploaden. Voor het uploaden van een foto moeten we gebruik maken van multer. Die slaat fotos op in en koppelt deze aan de informatie in de database. 
 
