@@ -778,14 +778,15 @@ Tot slot hebben we met linters geprobeerd de CSS schoner te maken. Bijna alle er
 
 Wij hebben in week 8 vooral gewerkt aan de functie om API-cocktails in de favorieten van de gebruiker te kunnen zetten. In het begin hebben wij het een beetje op dezelfde manier aangepakt als de reviews, door weer twee opties te hebben als actie voor het formulier en dus ook weer twee routes.
 
-
+<img width="695" alt="Screenshot 2025-04-03 at 19 08 17" src="https://github.com/user-attachments/assets/e5e0b842-af72-429b-9c4f-1732860166e5" />
+<img width="548" alt="Screenshot 2025-04-03 at 19 08 59" src="https://github.com/user-attachments/assets/7a6b3d95-29b6-41d0-b985-ef60a8665bf4" />
 
 
 Wij hebben het opslaan van de cocktail in de favorieten ook weer in een aparte functie gezet, zodat we niet onnodig code herhalen. Als de cocktail uit de API komt, voeren wij eerst de functie uit om deze in de database te zetten.
 
 Daarna wordt de functie om de cocktail toe te voegen aan de favorieten uitgevoerd.
 
-
+<img width="807" alt="Screenshot 2025-04-03 at 19 09 20" src="https://github.com/user-attachments/assets/c4fd8758-a318-4833-b6ff-b4b8db0812dd" />
 
 Het grootste deel van deze functie bestond al voordat wij eraan werkten, maar ons doel was om hier wat dingen aan toe te voegen om ervoor te zorgen dat de API-cocktails die in de database zijn gezet ook opgeslagen konden worden.
 
@@ -793,11 +794,12 @@ Het is helaas niet gelukt om dit te doen.
 
 Het probleem met het opslaan in de favorieten was de referentie naar userCocktails. Wij hebben geprobeerd hier iets mee te doen met refPath, maar kwamen er niet uit.
 
+<img width="669" alt="Screenshot 2025-04-03 at 19 28 44" src="https://github.com/user-attachments/assets/8360355b-559a-45d5-b7d5-19352f474477" />
 
 
 Daarna hebben wij geprobeerd een extra array te maken om het in op te slaan, maar toen lukte het niet om beide arrays aan te roepen bij de populate functies.
 
-
+<img width="674" alt="Screenshot 2025-04-03 at 19 30 34" src="https://github.com/user-attachments/assets/3f6ea873-48fd-4284-a564-0c1a005a4cd5" />
 
 Ook ging het waarschijnlijk fout met de ID van de API-cocktails, omdat deze een cijfer was, terwijl het een ObjectId moest zijn. Wij hebben verschillende dingen geprobeerd om het om te zetten van cijfer naar ObjectId, maar het is niet gelukt.
 
