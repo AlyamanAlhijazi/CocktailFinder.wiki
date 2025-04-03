@@ -110,6 +110,6 @@ Profile pagina:
 -Ik had ook opmerkingen over de vorm van de ul buttons inde profile pagina, het was niet duielijk voor bijna iederen welke is de gedrukte knop:
 ![426046231-fd960013-146e-44fe-be2b-7245dc9d5929](https://github.com/user-attachments/assets/e622b013-709c-40c1-b859-dda7dddd85c3)
 
-Zowzo het is niet de einde resultaat, dus het wordt hier nog een keer gekeken en aanpassen.
+Sowieso het is niet de einde resultaat, dus het wordt hier nog een keer gekeken en aanpassen. 
 
 # week 7
