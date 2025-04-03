@@ -735,6 +735,7 @@ alle info die nodig is wordt opgehaald en als het een API cocktail is wordt die 
 de review staat nu in de database bij de cocktail en de gemiddelde rating van die cocktail is geupdate.
 
 Deze week hebben we er ook voor gezorgd dat gebruikersgegevens correct worden weergegeven op de profielpagina, zoals hun gebruikersnaam en zelfgemaakte cocktails. Om eigen gemaakte cocktails op de profielpagina te laten zien, hebben we in de /profile route een variabele toegevoegd die alle cocktails ophaalt die door de ingelogde gebruiker zijn gemaakt:
+
 <img width="583" alt="Screenshot 2025-03-31 at 11 34 14" src="https://github.com/user-attachments/assets/4570ca44-3db7-4ec5-922b-44efebda2011" />
 
 Deze kan dan vervolgens gerenderd worden op de EJS-pagina. We willen uiteindelijk ook dat gebruikers hun profiel kunnen aanpassen, inclusief hun gebruikersnaam, e-mail en profielfoto. Dit moet nog verder worden uitgewerkt.
@@ -746,6 +747,7 @@ Bij het filter hebben we ook wat JavaScript toegevoegd, zodat het een knop is wa
 Uit tests met klasgenoten kregen we feedback dat het uploaden van een cocktail niet helemaal duidelijk was. Ze wisten niet precies wat ze waar moesten invullen en wat welke knop deed. Dit zorgde voor veel verwarring. Daarom hebben we de layout van de invoervelden aangepast, zodat het nu logischer aanvoelt qua plaatsing. Dit willen we nog een keer testen om te kijken of het beter werkt. Ook hebben we de "remove ingredient" knop aangepast naar een kruisje naast het desbetreffende ingrediënt. We hebben hier een stukje JavaScript voor gemaakt dat de dichtstbijzijnde .ingredient-row class verwijdert, zodat altijd het juiste ingrediënt verdwijnt en niet zomaar de laatste.
 
 Daarnaast hebben we geprobeerd flash messages in te stellen, maar dat werkt nog niet helemaal. We willen dat gebruikers een melding krijgen als ze een fout maken bij het inloggen of registreren. Het is ons wel gelukt om een melding te krijgen als een gebruiker een feature wil gebruiken waarvoor hij/zij ingelogd moet zijn. Dit hebben we gedaan door een isAuthenticated functie te maken:
+
 <img width="534" alt="Screenshot 2025-03-31 at 11 49 19" src="https://github.com/user-attachments/assets/13054584-3700-4931-9508-baa1c95af692" />
 
 Deze checkt of de gebruiker is ingelogd en redirect hem/haar naar de loginpagina als dat niet zo is. We hebben isAuthenticated toegevoegd aan bepaalde app.get en app.post routes. Maar het lukt nog niet om een foutmelding te laten zien als een wachtwoord of login niet klopt. De fout wordt wel gelogd in de terminal, maar verschijnt niet op de pagina zelf.
