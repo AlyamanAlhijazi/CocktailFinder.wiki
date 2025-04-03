@@ -49,5 +49,29 @@ ik heb in week 7 vooral gewerkt aan het toevoegen van reviews aan de API cocktai
 
 # week 8
 ik heb in week 8 vooral gewerkt aan de functie om API cocktails in je favoriten te kunnen zetten.
-ik heb het in het begin een beetje hetzelfde aangpakt als de reviews. 
+ik heb het in het begin een beetje hetzelfde aangpakt als de reviews. door weer 2 opties hebben als action voor de form en dus ook weer 2 routes .
 
+<img width="695" alt="Screenshot 2025-04-03 at 19 08 17" src="https://github.com/user-attachments/assets/e5e0b842-af72-429b-9c4f-1732860166e5" />
+<img width="548" alt="Screenshot 2025-04-03 at 19 08 59" src="https://github.com/user-attachments/assets/7a6b3d95-29b6-41d0-b985-ef60a8665bf4" />
+
+ik heb het opslaan van de cocktail in de favorieten dus ook weer in een aparte functie gezet zodat ik niet onnodig code herhaal.
+als de cocktail uit de API komt dan voer ik eerst de functie uit om deze in de database te zetten.
+
+daarna wordt de functie favorite uitgevoert
+
+<img width="807" alt="Screenshot 2025-04-03 at 19 09 20" src="https://github.com/user-attachments/assets/c4fd8758-a318-4833-b6ff-b4b8db0812dd" />
+
+
+het grootste deel van deze functie bestond al voordat ik er aan gewerkt had maar mijn doel was het om hier wat dingen aan toe te voegen om er voor te zorgen dat de API cocktails die in de database gezet waren ook opgeslagen konden worden
+
+het is niet gelukt om dit te doen
+
+het probleem met dingen opslaan in de favorieten was de ref naar userCocktails. ik heb geprobeert om hier wat te dien met refPath maar kon er niet uitkomen.
+
+<img width="669" alt="Screenshot 2025-04-03 at 19 28 44" src="https://github.com/user-attachments/assets/8360355b-559a-45d5-b7d5-19352f474477" />
+
+daarna heb ik geprobeert een extra array te maken om het in op te slaan maar toen lukte het me niet om bij de populate functies beide arrays aan te roepen
+
+<img width="674" alt="Screenshot 2025-04-03 at 19 30 34" src="https://github.com/user-attachments/assets/3f6ea873-48fd-4284-a564-0c1a005a4cd5" />
+
+ook ging het geloof ik fout met de id van de API cocktails omdat deze een cijfer waren en een object id moesten zijn. Ik heb verschillende dingen geprobeert om het om te zetten van cijfer naar object id maar het is niet gelukt
