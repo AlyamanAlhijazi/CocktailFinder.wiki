@@ -120,16 +120,25 @@ De zevende week en na de feedbacksessie spraken Alyaman en ik af dat hij het bac
 4-profiel-pagina/instellingen functies.
 
 ## **Zoekfunctie**
-Toen ik begon met het opzetten van de basis voor de zoekfunctie, verscheen de input direct in de HTTP-link.   Ik realiseerde me dat de reden de get methode was en om te voorkomen dat de zoekinhoud in de http link zou verschijnen, schakelde ik over van get naar post.
+Toen we de basis voor de zoekopdracht legden, verscheen de ingevoerde inhoud direct in de HTTP-link.   We realiseerden ons dat de reden hiervoor het gebruik van de get methode was en om te voorkomen dat de zoekinhoud in de http link zou verschijnen, schakelden we over van get naar post.
 ![image](https://github.com/user-attachments/assets/a0edadc9-d40b-4945-aab8-7d94570a25ea)
 
-![image](https://github.com/user-attachments/assets/674c50a3-3a53-4618-a28e-d790499029ce)
+![image](https://github.com/user-attachments/assets/674c50a3-3a53-4618-a28e-d790499029ce)# week 8
+
 ## **Sorteren**
+We hebben zowel filteren als sorteren, dus we hebben gekozen voor a-z en z-a sorteren. 
+In eerste instantie werd dit doorgegeven in het get home. Maar we hebben ook gemerkt dat de hele pagina wordt vernieuwd als een van de sorterenopties wordt geselecteerd. Het is een beetje storend en niet gebruiksvriendelijk. Een oplossing was om te sorteren op client said en niet server said.
+De oude code in serversaid:
+![d1da7b1a-9dcf-4155-b832-02a1fe39d7db](https://github.com/user-attachments/assets/1a6aac52-6d42-4cda-87bd-8bc815bda508)
+
 ![Uploading Schermafbeelding 2025-04-01 015448.png…]()
 De einde resultaat in grooter schermen:
 
 ![image](https://github.com/user-attachments/assets/1449495a-aae3-4841-9242-a90c5e305ee1)
 De einde resultaat in kleine schermen:
-![Uploading image.png…]()
-
+![image](https://github.com/user-attachments/assets/d94cd502-4e31-4b85-9fc4-5ab80c1ab041)
+We wilden ervoor zorgen dat naast de alfabetische sortering ook op rating worden ingedeeld, maar omdat database (arrya drinks) geen rating heeft. Wij moeten zoeken met function cocktails.find() om de beoordeling te vinden.
+Ik heb geprobeerd de naam door te geven, maar dat werkte niet en het bleef een lege waarde teruggeven.
+Omdat er geen waarde werd teruggegeven, ik wiest niet hoe ik verder moest gaan en kon ik bijvoorbeeld niet elke cocktail de juiste beoordeling geven.
+Als gevolg daarvan kon ik het niet toevoegen aan de lijst en het gebruiken in script voor sortering.
 
