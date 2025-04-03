@@ -36,7 +36,7 @@ Bij het maken van de home page had ik nog moeite met het bedenken van hoe wij he
 - Zijn er dingen in ons concept van de site, die heel lastig of niet reëel zouden kunnen zijn met uitwerken?
 
 ## Week 5
-Deze week heb ik nog definitieve stippen op de styling gezet, zoals het checken bij de doelgroep en een besluit maken over het lettertype. De afwegingen die wij hebben gedaan bij het lettertype staan in de algemene wiki. 
+Deze week heb ik nog definitieve stippen op de styling gezet, zoals het checken bij de doelgroep en een besluit maken over het lettertype. De afwegingen die wij hebben gedaan bij het lettertype staan in de algemene wiki.
 
 Daarnaast heb ik ervoor gezorgd dat de views correct gelinkt werden met de desbetreffende ejs pagina. Dit ging goed voor de pagina's naast de pagina's die informatie van de API gebruikten. Na het opzoeken, kwam ik erachter dat ik was vergeten om bij app.get de API nog niet eens had aangesproken. Door dit toe te voegen laadde de pagina correct. Voor nu heb ik bij deze pagina wat simpele css toegevoegd zodat het er wat cleaner uitzag.
 
