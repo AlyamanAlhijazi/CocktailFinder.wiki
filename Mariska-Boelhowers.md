@@ -43,5 +43,11 @@ dit haalt alle cocktails op die beginnen met de letter die je in de link invult.
 het was vrij vervelend om met deze api te werken omdat de opties ermee heel beperkt waren. volgende keer zal ik een betere api zoeken waar ik meer opties heb.
 
 # week 7
+ik heb in week 7 vooral gewerkt aan het toevoegen van reviews aan de API cocktails
 
+
+
+# week 8
+ik heb in week 8 vooral gewerkt aan de functie om API cocktails in je favoriten te kunnen zetten.
+ik heb het in het begin een beetje hetzelfde aangpakt als de reviews. 
 
