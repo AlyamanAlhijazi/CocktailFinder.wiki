@@ -124,3 +124,12 @@ Toen ik begon met het opzetten van de basis voor de zoekfunctie, verscheen de in
 ![image](https://github.com/user-attachments/assets/a0edadc9-d40b-4945-aab8-7d94570a25ea)
 
 ![image](https://github.com/user-attachments/assets/674c50a3-3a53-4618-a28e-d790499029ce)
+## **Sorteren**
+![Uploading Schermafbeelding 2025-04-01 015448.png…]()
+De einde resultaat in grooter schermen:
+
+![image](https://github.com/user-attachments/assets/1449495a-aae3-4841-9242-a90c5e305ee1)
+De einde resultaat in kleine schermen:
+![Uploading image.png…]()
+
+
