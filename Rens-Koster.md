@@ -76,5 +76,15 @@ Ook heb ik geprobeerd om de flash messages in te stellen, maar heb hier nogsteed
 Deze checkt of de gebruiker is ingelogd en als dat niet zo is redirect hij de user naar de login page. isAuthenticated heb ik vervolgens toegevoegd aan bepaalde app.get en app.posts. Maar het lukt mij dus niet om de message te displayen als het wachtwoord of login gegevens verkeerd zijn, het wordt wel aangegeven in de terminal, maar het word gewoon niet getoond op de page zelf.
 
 ### Feedback vragen
--Hoe kan ik deze messages wel Laten werken
--
+- Hoe kan ik deze messages wel Laten werken
+
+## Week 8
+Deze week heb ik vooral gefocused op bepaalde bestaande functies die we hebben en die te verbeteren. Mariska heeft ervoor gezorgd API cocktails ook reviewed kunnen worden, en daarom heb ik de top cocktails geüpdatet zodat zij ook deze nieuwe API cocktails bevatten. Dit doe ik door eerst de top 5 uit de API te halen en daarna de top 5 uit de uploaded, allebei uit de database. Deze combine ik vervolgens tot een array, die ze weer op de goeie manier sort en ze sliced weer tot 5 cocktails die displayed kunnen worden. Zo ziet de code eruit: 
+
+    const combinedTopCocktails = [...dbTopCocktails, ...apiTopCocktails]
+      .sort((a, b) => b.averageRating - a.averageRating)
+      .slice(0, 5);
+
+Ook heb ik wat errors gefixt bij het raten, zo gingen de sterren in reverse order, de 1e ster was 5 en de 5e was 1. Heb eerst dit geprobeerd op te lossen door in de ejs file de order voor de buttons aan te passen, maar hierdoor ging er iets fout in de css. Uiteindelijk heb ik dit opgelost door direction: rtl toe te voegen. dit reversed de direction van de html en hierdoor bleek het te werken.
+
+Ook heb ik de styling van het favorieten aangepast; het heeft nu een cleanere look en toggled goed als je de cocktail wilt opslaan. Ook heb ik in het laden van de route een aanpassing gemaakt dat hij eerst kijkt of de gebruiker is ingelogd, als dit zo is kijkt hij of hij door de gebruiker gefavorite is, en als dit het geval is voegt hij de class toe zodat het hartje gevuld blijft als de cocktail opgeslagen is.
