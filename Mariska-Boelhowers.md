@@ -32,4 +32,6 @@ ik heb ook een view gemaakt met een form om de filters toe te kunnen pasen maar 
 
 <img width="986" alt="Screenshot 2025-03-24 at 11 07 23" src="https://github.com/user-attachments/assets/be03f3a6-bad5-4a72-b1a3-2e8fa982c2be" />
 
+het is uiteindelijk gelukt om dit te fixen (de defer werkten niet helemaal goed toen de link naar t script in de head stond dus dat heb ik daar weg gehaald en onder in de body gezet)
 
+ik heb 
