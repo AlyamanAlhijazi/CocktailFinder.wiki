@@ -828,6 +828,7 @@ Ook ging het waarschijnlijk fout met de ID van de API-cocktails, omdat deze een 
 ## **Profile stylen aanpassen**
 Na dat de baceknd deel van de profile pagina(opslagen resepten in twee lijsten: geuploden resepten en favoriten) heb meer aan de style gewerkt.
 ![Schermafbeelding 2025-04-01 030748](https://github.com/user-attachments/assets/8ad3d717-e8f4-491f-9426-a4ec7cdcd2df). 
+
 en na paar dingen die aangepast worden:
 ![Schermafbeelding 2025-04-02 171631](https://github.com/user-attachments/assets/13adb772-6b40-464a-9925-8043dbe1f46d)
 
@@ -836,5 +837,6 @@ Op de profilepagina kan de gebruiker de registratiegegevens zoals naam en e-mail
 ![Schermafbeelding 2025-04-03 023554](https://github.com/user-attachments/assets/3996df96-8598-4677-b4bf-832508f67ac7)
 ![Schermafbeelding 2025-04-03 001829](https://github.com/user-attachments/assets/7e9f95fe-c4c4-4d92-a2a7-9bd1ca289c76)
 ![Schermafbeelding 2025-04-03 023353](https://github.com/user-attachments/assets/821125ce-15b2-4d7e-a38e-e456a11e9baa)
+
 Op de profielpagina kan de gebruiker de registratiegegevens, zoals naam en e-mailadres, bewerken. We konden de naam en het e-mailadres wijzigen. Toen we echter een foto van de gebruiker wilden toevoegen, werkte dit niet en zelfs als de foto was geselecteerd, verscheen de naam niet in de Terminal. Toen ik Chatter raadpleegde om uit te zoeken waarom, stond er dat de afbeeldingssleutels vóór de MULter moesten worden doorgegeven, dus ik definieerde het na de MULter, maar het werkte niet. Na vele mislukte pogingen, heb ik het uploaden van een afbeelding voor de gebruiker verwijderd en de huidige afbeelding als stakholder behouden
 
