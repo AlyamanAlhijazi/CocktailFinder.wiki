@@ -774,4 +774,30 @@ Verder hebben we de styling van de favorietenknop aangepast. Het heeft nu een st
 Tot slot hebben we met linters geprobeerd de CSS schoner te maken. Bijna alle errors zijn opgelost, behalve die over camelCasing etc., omdat we geen tijd meer hadden om al deze namen consistent te maken. We hebben ook Prettier geïnstalleerd en toegepast op de CSS om de code netter te maken
 
 
+# week 8
+
+Wij hebben in week 8 vooral gewerkt aan de functie om API-cocktails in de favorieten van de gebruiker te kunnen zetten. In het begin hebben wij het een beetje op dezelfde manier aangepakt als de reviews, door weer twee opties te hebben als actie voor het formulier en dus ook weer twee routes.
+
+
+
+
+Wij hebben het opslaan van de cocktail in de favorieten ook weer in een aparte functie gezet, zodat we niet onnodig code herhalen. Als de cocktail uit de API komt, voeren wij eerst de functie uit om deze in de database te zetten.
+
+Daarna wordt de functie om de cocktail toe te voegen aan de favorieten uitgevoerd.
+
+
+
+Het grootste deel van deze functie bestond al voordat wij eraan werkten, maar ons doel was om hier wat dingen aan toe te voegen om ervoor te zorgen dat de API-cocktails die in de database zijn gezet ook opgeslagen konden worden.
+
+Het is helaas niet gelukt om dit te doen.
+
+Het probleem met het opslaan in de favorieten was de referentie naar userCocktails. Wij hebben geprobeerd hier iets mee te doen met refPath, maar kwamen er niet uit.
+
+
+
+Daarna hebben wij geprobeerd een extra array te maken om het in op te slaan, maar toen lukte het niet om beide arrays aan te roepen bij de populate functies.
+
+
+
+Ook ging het waarschijnlijk fout met de ID van de API-cocktails, omdat deze een cijfer was, terwijl het een ObjectId moest zijn. Wij hebben verschillende dingen geprobeerd om het om te zetten van cijfer naar ObjectId, maar het is niet gelukt.
 
