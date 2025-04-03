@@ -778,6 +778,15 @@ We wilden ervoor zorgen dat naast de alfabetische sortering ook op rating worden
 Wij hebben geprobeerd de naam door te geven, maar dat werkte niet en het bleef een lege waarde teruggeven.
 Omdat er geen waarde werd teruggegeven, wij wisten niet hoe verder moest gaan en kan bijvoorbeeld niet elke cocktail de juiste beoordeling geven.
 Als gevolg daarvan konden wij het niet toevoegen aan de lijst en het gebruiken in script voor sortering.
+
+## Toevoeging van favorietenfunctionaliteit
+Om gebruikers in staat te stellen hun favoriete cocktails op te slaan, hebben wij een POST-route geïmplementeerd waarmee cocktails aan een favorietenlijst kunnen worden toegevoegd. Hiervoor is het gebruikersmodel aangepast door een extra veld toe te voegen voor favorieten. Aan de frontend is er een favoriet-knop toegevoegd waarmee gebruikers cocktails kunnen opslaan en verwijderen uit hun lijst.
+
+## Aanbevelingen genereren
+Om de gebruikerservaring te verbeteren, hebben wij een aanbevelingsfunctie ontwikkeld die cocktails suggereert op basis van de favoriete drankjes van de gebruiker. Dit hebben wij gerealiseerd met:
+* Een async functie om de favorieten op te halen en de ingrediënten daarvan te vergelijken met de rest van de user cocktails.
+* Een aanpassing van de home-route, zodat aanbevelingen getoond worden.
+
 ## Week 8
 ### Top cocktail update
 Deze week hebben we vooral gefocust op het verbeteren van bestaande functies. Mariska heeft ervoor gezorgd dat API-cocktails nu ook gereviewd kunnen worden, dus hebben we de "top cocktails" functie aangepast zodat deze ook API-cocktails bevat. Dit doen we door eerst de top 5 uit de API te halen en daarna de top 5 uit de database met door gebruikers geüploade cocktails. Vervolgens combineren we deze twee lijsten, sorteren ze op rating en slicen ze terug naar een lijst van 5 cocktails die worden weergegeven:
