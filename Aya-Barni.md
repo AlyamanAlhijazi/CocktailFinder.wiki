@@ -113,3 +113,14 @@ Profile pagina:
 Sowieso het is niet de einde resultaat, dus het wordt hier nog een keer gekeken en aanpassen. 
 
 # week 7
+De zevende week en na de feedbacksessie spraken Alyaman en ik af dat hij het backend-gedeelte van de profielpagina zou overnemen en ik de stijlen zou aanpassen. Helaas viel mijn moeder en brak haar knie, dus ik moest veel tijd besteden aan haar verzorging (het is belangrijk om te vermelden dat ik bij mijn ouders woon, mijn ouders spreken geen Nederlands dus het was moeilijk om zorghulp te vragen voor haar te zorgen). Helaas had ik in week 7 niet veel tijd om aan mijn opdrachten te werken, maar daarna kon ik er echt aan beginnen. Dingen waar ik aan moest werken waren:
+1-zoekfunctie
+2-sorteren
+3-profiel-pagina/stijlen
+4-profiel-pagina/instellingen functies.
+
+## **Zoekfunctie**
+Toen ik begon met het opzetten van de basis voor de zoekfunctie, verscheen de input direct in de HTTP-link.   Ik realiseerde me dat de reden de get methode was en om te voorkomen dat de zoekinhoud in de http link zou verschijnen, schakelde ik over van get naar post.
+![image](https://github.com/user-attachments/assets/a0edadc9-d40b-4945-aab8-7d94570a25ea)
+
+![image](https://github.com/user-attachments/assets/674c50a3-3a53-4618-a28e-d790499029ce)
