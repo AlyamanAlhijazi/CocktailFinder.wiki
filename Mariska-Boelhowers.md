@@ -34,4 +34,14 @@ ik heb ook een view gemaakt met een form om de filters toe te kunnen pasen maar 
 
 het is uiteindelijk gelukt om dit te fixen (de defer werkten niet helemaal goed toen de link naar t script in de head stond dus dat heb ik daar weg gehaald en onder in de body gezet)
 
-ik heb 
+ik heb verder gewerkt aan de filter functie deze week en ik heb hierbij heel veel geprototyped. 
+veel delen van de functies heb ik meerdere keren opnieuw geschreven of aangepast om het beter/ efficiënter te maken.
+uiteindelijk is het me gelukt om deze functie werkent te krijgen maar toen wat er een beetje een probleem met hoe ik de cocktails opvroeg.
+omdat ik de cocktails opvroeg met al 1 van de filters in de link naar de API kreeg in niet alle info per cocktail maar alleen de id, naam een foto. om de rest van de filters toe te passen moest ik wel alle info hebben van de cocktail. om de rest van de info te krijgen moest ik over de array met de cocktails heen loopen en voor elke cocktail de info opvragen uit de API met t id. Dit werkte wel maar hierdoor kon ik maar een beperkt aantal cocktails ophalen omdat de API maar 60 requests elke 10 seconden accepteert. ik wou dus een mannier om minder requests te doen omdat als je er te veel opvraagt je een error krijgt en de server afsloot. ik heb gekeken welke opties in hierin had en kwam tot de conclusie dat ik de meeste cocktails(met alle info over die cocktails) op kon vragen doormiddel van search.php?f= .
+dit haalt alle cocktails op die beginnen met de letter die je in de link invult. dus ik heb mijn code aangepast zodat het eerst alle cocktails ophaalt en vervolgens pas filters toepast. dit werkte goed en veroorzaakte geen errors met dat ik te veel requests deed dus heb ik de rest van mijn code aangepast zodat de filters weer goed werkte. de uiteindelijke functie voor het filteren staat in de gezamelijke wiki. 
+
+het was vrij vervelend om met deze api te werken omdat de opties ermee heel beperkt waren. volgende keer zal ik een betere api zoeken waar ik meer opties heb.
+
+# week 7
+
+
